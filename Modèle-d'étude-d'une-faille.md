@@ -8,8 +8,8 @@
 
 # Tester/Observer/Analyser
 * Proposer des payloads à utiliser :
- ** explication de la structure générale du payload
- ** payload(s) neutres (non dangereux) pour vérifier un comportement 
- ** payload(s) dangereux 
+   * explication de la structure générale du payload
+   * payload(s) neutres (non dangereux) pour vérifier un comportement 
+   * payload(s) dangereux 
 
 * Proposer une liste de vérification à réaliser (optionnel)
