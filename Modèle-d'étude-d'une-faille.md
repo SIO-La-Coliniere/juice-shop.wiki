@@ -1,3 +1,5 @@
+# Contextualiser
+
 * Présenter la faille étudiée
 * Enunérer les cas où la faille apparaît  : 
 	« une faille X apparaît lorsqu’une application : ... »
