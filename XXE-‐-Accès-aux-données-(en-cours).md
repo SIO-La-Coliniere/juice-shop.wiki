@@ -152,12 +152,13 @@ Exemple générique :
 ## 📣 Présentation du défi
 [Récupération de données sensibles](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xxe.html#_retrieve_the_content_of_cwindowssystem_ini_or_etcpasswd_from_the_server) : Retrieve the content of C:\Windows\system.ini or /etc/passwd from the server
 
-
-## 🏆 Résolution du défi
-* 🔍 démarche d’exploitation (avec preuves/captures)
-* 🛡️ mesures de correction côté développeur
-* 📝 retour d’expérience / ce qui est à retenir
-
 Dans OWASP Juice Shop, la vulnérabilité apparaît dans la fonctionnalité d’**import de panier**, qui accepte un fichier XML mal validé.
 Dans Juice Shop, l’impact principal est la **lecture de fichiers locaux**.
 Dans Juice Shop, la cible est l’endpoint d’**import de panier**.
+
+## 🏆 Résolution du défi
+Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
+* 🔍 La démarche d’exploitation : payloads utilisés et résultats obtenus (avec preuves/captures)
+* 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
+* 📝 Un retour d’expérience : ce qui est à retenir
+
