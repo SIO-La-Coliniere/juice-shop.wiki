@@ -2,8 +2,30 @@
 
 ## 🔍 Présentation de la vulnérabilité (description et principe)
 
-Une **XXE (XML External Entity Injection)** est une vulnérabilité qui survient lorsqu’une application traite des données XML sans désactiver les fonctionnalités avancées du parseur XML, notamment la résolution d’entités externes. 
- 
+
+Une **XXE (XML External Entity Injection)** est une vulnérabilité qui survient lorsqu’une application traite des données XML sans désactiver les fonctionnalités avancées du parseur XML (eXtensible Markup Language), notamment la résolution d’entités externes. 
+
+Le XML est un métalangage de balisage, autrement dit, un moyen de formaliser du texte. Il est reconnaissable par son utilisation des chevrons et son extensibilité, permettant ainsi d’ajouter de nouvelles balises. Une entité est, globalement, l’équivalent XML d’une variable et permet de définir des éléments que l’on pourra placer ensuite ailleurs dans le code.
+
+**Exemple d'entité interne**
+```xml
+<?xml version="1.0"?> 
+<!DOCTYPE message [ <!ENTITY signature "Cordialement, L'équipe Support"> ]> 
+<message> 
+    <body>Merci pour votre message.</body> 
+    <footer>&signature;</footer> 
+</message>
+```
+**Exemple d'entité externe qui pointe vers une ressource distante**
+```xml
+<?xml version="1.0"?> 
+<!DOCTYPE note [ <!ENTITY externalText SYSTEM "http://example.com/message.txt"> ]> 
+<note> 
+     <title>Notification</title> 
+     <content>&externalText;</content> 
+</note>
+```
+
 Un attaquant peut alors injecter une entité XML pointant vers un fichier local, une ressource interne ou un service externe.  
 Lorsque le parseur tente de résoudre cette entité, il divulgue des informations sensibles ou interagit avec des systèmes internes.
 
