@@ -113,7 +113,7 @@ Exemple générique :
 <foo>&xxe;</foo>
 ```
 
-# 🛡️ Liste de vérification (optionnel)
+# ✅ Liste de vérification (optionnel)
 [ ] Désactiver la résolution d’entités externes
 [ ] Désactiver les déclarations DOCTYPE
 [ ] Utiliser un parseur XML sécurisé
@@ -122,6 +122,14 @@ Exemple générique :
 [ ] Préférer des formats plus sûrs (JSON)
 [ ] Isoler les traitements XML complexes dans une sandbox
 
+# 🏱 Attendus du pentest
+
+## 📣 Présentation du défi
+
+## 🏆 Résolution du défi
+* 🔍 démarche d’exploitation (avec preuves/captures)
+* 🛡️ mesures de correction côté développeur
+* 📝 retour d’expérience / ce qui est à retenir
 
 Dans OWASP Juice Shop, la vulnérabilité apparaît dans la fonctionnalité d’**import de panier**, qui accepte un fichier XML mal validé.
 Dans Juice Shop, l’impact principal est la **lecture de fichiers locaux**.
