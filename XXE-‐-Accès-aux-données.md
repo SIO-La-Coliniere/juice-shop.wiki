@@ -67,7 +67,7 @@ Exemple générique :
 <root>
   <data>&xxe;</data>
 </root>
-
+```
 
 ## 🧪 Payloads neutres (non dangereux)
 
