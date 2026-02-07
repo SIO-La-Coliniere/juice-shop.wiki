@@ -150,7 +150,8 @@ Exemple générique :
 # 🏱 Attendus du pentest
 
 ## 📣 Présentation du défi
-[Récupération de données sensibles](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xxe.html#_retrieve_the_content_of_cwindowssystem_ini_or_etcpasswd_from_the_server)
+[Récupération de données sensibles](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xxe.html#_retrieve_the_content_of_cwindowssystem_ini_or_etcpasswd_from_the_server) : Retrieve the content of C:\Windows\system.ini or /etc/passwd from the server
+
 
 ## 🏆 Résolution du défi
 * 🔍 démarche d’exploitation (avec preuves/captures)
