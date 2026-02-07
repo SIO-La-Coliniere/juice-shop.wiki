@@ -18,7 +18,7 @@
 
 # 🏱 Attendus du pentest
 
-## Présentation du défi
+## 📣 Présentation du défi
 
 ## 🏆 Résolution du défi
 * 🔍 démarche d’exploitation (avec preuves/captures)
