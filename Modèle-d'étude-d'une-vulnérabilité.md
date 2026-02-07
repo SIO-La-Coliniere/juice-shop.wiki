@@ -18,6 +18,9 @@
 
 # 🏱 Attendus du pentest
 
+## Présentation du défi
+
+## Résolution du défi
 * démarche d’exploitation (avec preuves/captures)
 * mesures de correction côté développeur
 * retour d’expérience / ce qui est à retenir
