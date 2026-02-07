@@ -21,6 +21,7 @@
 ## 📣 Présentation du défi
 
 ## 🏆 Résolution du défi
-* 🔍 démarche d’exploitation (avec preuves/captures)
-* 🛡️ mesures de correction côté développeur
-* 📝 retour d’expérience / ce qui est à retenir
+Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
+* 🔍 La démarche d’exploitation : payloads utilisés et résultats obtenus (avec preuves/captures)
+* 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
+* 📝 Un retour d’expérience : ce qui est à retenir
