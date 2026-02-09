@@ -5,4 +5,7 @@ L'application web Juice Shop se veut l'antithèse d'une application modèle ou d
 **Il s'agit d'un outil de sensibilisation, de formation, de démonstration et d'exercices sur les risques de sécurité des applications web modernes.**
 
 
-Ce wiki propose d'étudier de nombreuses vulnérabilités.
+Ce wiki propose d'étudier de nombreuses vulnérabilités au travers des missions de pentest.
+
+Afin de mener à bien ces missions, vous devez créer sur ce projet, une branche qui contiendra vos comptes rendus ainsi que vos évolutions de code.
+
