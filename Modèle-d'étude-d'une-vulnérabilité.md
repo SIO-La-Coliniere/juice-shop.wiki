@@ -1,20 +1,20 @@
 # 🧩 Contextualiser
 
-* 🔍 Présenter la vulnérabilité étudiée (description et principe)
-* 📘 Enunérer les cas où la vulnérabilité apparaît  : 
+## 🔍 Présenter la vulnérabilité étudiée (description et principe)
+## 📘 Enunérer les cas où la vulnérabilité apparaît  : 
 	« une faille X apparaît lorsqu’une application : ... »
-* 🎯 Indiquer ce que permet la vulnérabilité (impacts possibles en contexte réel)
+## 🎯 Indiquer ce que permet la vulnérabilité (impacts possibles en contexte réel)
 
 # 🧭 Cartographier
-* Donner des pistes sur ce qu’il faut chercher à analyser dans l’application
+## Donner des pistes sur ce qu’il faut chercher à analyser dans l’application
 
 # 🧪 Tester/Observer/Analyser 
-* Proposer des payloads à utiliser :
+## Proposer des payloads à utiliser :
    * explication de la structure générale du payload
    * payload(s) neutres (non dangereux) pour vérifier un comportement 
    * 🚫 payload(s) dangereux 
 
-* ✅ Proposer une liste de vérification à réaliser (optionnel)
+## ✅ Proposer une liste de vérification à réaliser (optionnel)
 
 # 🏱 Attendus du pentest
 
