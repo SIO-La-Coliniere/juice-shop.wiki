@@ -21,7 +21,7 @@
 ## 📣 Présentation du défi
 
 ## 🏆 Résolution du défi
-Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
+Déposer sur votre branche, un fichier au format markdown portant le nom de la vulnérabilité et correspondant au compte rendu de l'activité de pentest qui précise :
 * 🔍 La démarche d’exploitation : payloads utilisés et résultats obtenus (avec preuves/captures)
-* 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
+* 🛡️ Les mesures de correction envisageables au niveau du code. Si ces dernières ont été implémentées, indiqué la référence du commit associé à la modification du code.
 * 📝 Un retour d’expérience : ce qui est à retenir
