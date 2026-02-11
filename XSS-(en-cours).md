@@ -38,7 +38,7 @@ Cela peut donc se traduire par :
 # 🧪 Tester/Observer/Analyser 
 ## Proposer des payloads à utiliser :
 
-💡Rappel : les payloads présentés ci-dessous peuvent être injectés soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé).
+💡Rappel : les payloads présentés ci-dessous peuvent être injectés comme valeur de champ soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé).
 
 ### 📦  Structure générale d'un payload XSS
 
