@@ -1,7 +1,14 @@
 # 🧩 Contextualiser
 
 ## 🔍 Présenter la vulnérabilité étudiée (description et principe)
-Cross‑Site Scripting (XSS) — vulnérabilité permettant l’injection et l’exécution de code (JavaScript ou HTML) dans le contexte d’une page web visitée par un utilisateur. Elle survient lorsque des données contrôlées par un attaquant sont renvoyées au navigateur sans validation ni encodage adaptés.
+
+Cross‑Site Scripting (XSS) est une famille de vulnérabilités où une application web renvoie du contenu non fiable dans une page, permettant l’exécution de code (souvent JavaScript) dans le navigateur de la victime avec le contexte de confiance du site. 
+
+On distingue trois formes principales :
+
+XSS réfléchi : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
+XSS stocké : le script est persisté(stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère ke script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
+XSS DOM‑based : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
 
 ## 📘 Enunérer les cas où la vulnérabilité apparaît  : 
 - l'application réagit à une entrée utilisateur (saisie dans un champ de formulaire, en-tête HTTP, paramètre d'URL,...)
@@ -9,6 +16,9 @@ Cross‑Site Scripting (XSS) — vulnérabilité permettant l’injection et l�
 - du code Javascript côté client s'exécute et manipule le DOM.  
 
 ## 🎯 Indiquer ce que permet la vulnérabilité (impacts possibles en contexte réel)
+La variété des attaques XSS est quasi illimitée ; elles consistent généralement à transmettre à l'attaquant, des données privées telles que des cookies ou d'autres informations de session, à rediriger la victime vers un contenu web contrôlé par l'attaquant, ou à effectuer d'autres opérations malveillantes sur la machine de l'utilisateur en se faisant passer pour le site vulnérable.
+
+Cela peut donc se traduire par : 
 - Vol de cookies et usurpation de session.
 - Défiguration de site web
 - Exécution d’actions au nom de l’utilisateur (amplification CSRF).
@@ -20,16 +30,40 @@ Cross‑Site Scripting (XSS) — vulnérabilité permettant l’injection et l�
 * Points d'entrée de l'interface  : champs de recherche, de formulaires, de profil, d’upload ; paramètres d’URL
 * Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme Insomnia, ou en ligne de commande avec curl)
 * Zones de réflexion : tout endroit où l’entrée utilisateur est affichée (texte, attributs HTML, valeurs d’input, titres, messages d’erreur).
-* Manipulations DOM côté client: recherche de innerHTML, insertAdjacentHTML, document.write, eval, setAttribute sans encodage. Vérifier l’utilisation de location.* et document.referrer.
-* Comportement des en‑têtes : redirections, messages d’erreur, pages accessibles après authentification, en-tête CSP ([Content Security Policy](https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CSP)).
+* Manipulations DOM côté client: recherche d'éléments à risques comme innerHTML, document.write, eval, ... sans encodage. 
+* Vérification de la configuration et du comportement des en‑têtes : redirections, messages d’erreur, pages accessibles après authentification, en-tête CSP ([Content Security Policy](https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CSP)).
 * Stockage côté serveur : endpoints acceptant et stockant du contenu (feedback, reviews, profile updates).
 
 
 # 🧪 Tester/Observer/Analyser 
 ## Proposer des payloads à utiliser :
-   * explication de la structure générale du payload
-   * payload(s) neutres (non dangereux) pour vérifier un comportement 
-   * 🚫 payload(s) dangereux 
+
+💡Rappel : les payloads présentés ci-dessous peuvent être injectés soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé).
+
+### 📦  Structure générale d'un payload XSS
+
+Selon le contexte d’injection (HTML, attribut, JS, CSS, URL), les vecteurs diffèrent :
+- Vecteur HTML (injection de balise/attribut)
+- Vecteur URL (code javascript ou données non fiables insérées dans un lien) 
+- Vecteur événement (onerror, onclick, etc.)
+- Vecteur DOM (données injectées puis écrites via innerHTML, etc.)
+ 
+### 🧪 payload(s) neutres (non dangereux) pour vérifier un comportement 
+
+- `<<XSS>>` (texte brut) → vérifie la réflexion dans la page.
+- `&lt;script&gt;test&lt;/script&gt;` → vérifie si l’application échappe correctement les caractères spéciaux.
+- `"><XSS test>` → brise un attribut et révèle une éventuelle injection d’attribut.
+- ``{{7*7}}`` (si moteur de template) → détecte des évaluations côté client non désirées
+
+### 🚫 payload(s) dangereux 
+
+- Balise <script> / événement inline qui déclenche une exécution JavaScript (PoC).
+
+`<iframe src="javascript:alert('xss')">`
+
+
+- URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
+- Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (innerHTML, location.hash, etc.).
 
 ## ✅ Proposer une liste de vérification à réaliser (optionnel)
 
