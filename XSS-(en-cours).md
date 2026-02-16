@@ -40,7 +40,7 @@ Cela peut donc se traduire par :
 # 🧪 Tester/Observer/Analyser 
 ## Proposer des charges utiles (payloads) à utiliser :
 
-**💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
+**💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
 
 ### 📦  Structure générale d'un payload XSS
 
@@ -48,7 +48,7 @@ Selon le contexte d’injection (HTML, attribut, JS, CSS, URL), les vecteurs dif
 - Vecteur HTML (injection de balise/attribut)
 - Vecteur URL (code javascript ou données non fiables insérées dans un lien) 
 - Vecteur événement (onerror, onclick, etc.)
-- Vecteur DOM (données injectées puis écrites via innerHTML, etc.)
+- Vecteur DOM (données injectées puis écrites via des fonctions sensibles comme innerHTML, outerHTML, document.write, etc.)
  
 ### 🧪 payload(s) neutres (non dangereux) pour vérifier un comportement 
 
@@ -63,8 +63,9 @@ Selon le contexte d’injection (HTML, attribut, JS, CSS, URL), les vecteurs dif
 
 `<iframe src="javascript:alert('xss')">`
 
-
 - URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
+`<iframe src="javascript:alert('xss')">`
+
 - Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (innerHTML, location.hash, etc.).
 
 ## ✅ Proposer une liste de vérification à réaliser (optionnel)
@@ -73,12 +74,11 @@ Selon le contexte d’injection (HTML, attribut, JS, CSS, URL), les vecteurs dif
 
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
 
-## 📣 Présentation du défi
-Il existe plusieurs défis XSS (ordre croissant de difficultés).
+## 📣 Présentation du.des défi.s
+Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
 
 * DOM XSS :star:: réaliser une attaque DOM XSS
-* (Bonus Payload :star::) 
-* Reflected XSS :star::star:: réaliser une attaque XSS réflechie
+* Reflected XSS :star::star:: réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
 * API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_
 * Client-side XSS Protection :star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté client
 * CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/).
@@ -86,7 +86,7 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés).
 * Server-side XSS Protection :star::star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
 * Video XSS :star::star::star::star::star::star:: effectuer une attaque XSS en embarquant la charge utile dans une vidéo
 
-## 🏆 Résolution du défi
+## 🏆 Résolution du.des défi.s
 Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
