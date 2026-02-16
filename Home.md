@@ -19,7 +19,7 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
   * expose une API REST offrant certaines fonctionnalités
 
 2. **Côté client** : un frontend développé selon **2 modèles**  
-  * **HTML/Javascript sans framework** : pour certaines pages, dîtes "legacy" 
+  * **HTML/Javascript sans framework** : pour certaines pages, dîtes **"legacy"** 
   * architecture moderne avec utilisation du **framework Angular** : page SPA, Single Page Application, une seule page HTML, dont le contenu change dynamiquement sans rechargement grâce à JavaScript.
 
 
