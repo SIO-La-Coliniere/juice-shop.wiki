@@ -5,7 +5,30 @@ L'application web Juice Shop se veut l'antithèse d'une application modèle ou d
 **Il s'agit d'un outil de sensibilisation, de formation, de démonstration et d'exercices sur les risques de sécurité des applications web modernes.**
 
 
-Ce wiki propose d'étudier de nombreuses vulnérabilités au travers des missions de pentest.
+Ce wiki propose d'étudier de [nombreuses vulnérabilités](https://pwning.owasp-juice.shop/companion-guide/latest/part1/categories.html) au travers des missions de pentest.
 
 Afin de mener à bien ces missions, vous devez créer sur ce projet, une branche qui contiendra vos comptes rendus ainsi que vos évolutions de code.
+
+# IMPORTANT : A lire avant de de débuter les challenges : un point sur l'architecture de l'application
+
+OWASP Juice Shop est une application web entièrement développée en **JavaScript** et **TypeScript**.
+<img width="1122" height="378" alt="image" src="https://github.com/user-attachments/assets/ab78b5c9-bbe4-4ca1-81c4-28269057afac" />
+
+1. **Côté serveur** : un backend en **Express** (hébergée sur une serveur Node.js) 
+  * distribue le code côté client au navigateur
+  * expose une API REST offrant certaines fonctionnalités
+
+2. **Côté client** : un frontend développé selon **2 modèles**  
+  * **HTML/Javascript sans framework** : pour certaines pages, dîtes "legacy" 
+  * architecture moderne avec utilisation du **framework Angular** : page SPA, Single Page Application, une seule page HTML, dont le contenu change dynamiquement sans rechargement grâce à JavaScript.
+
+
+| Critère d’analyse                   | Page Legacy                                     | Page SPA (Angular)                                      |
+|-------------------------------------|--------------------------------------------------|---------------------------------------------------------|
+| **Structure de l’URL**              | Pas de `/#/`                                     | Présence systématique de `/#/` (routing Angular)        |
+| **Chargement des pages**            | Rechargement complet à chaque navigation         | Aucune recharge complète : mise à jour dynamique du DOM |
+| **Source visible dans DevTools**    | Fichier HTML autonome (ex : `profile`, `/ftp/...`) | Un seul `index.html` + bundles JS Angular               |
+| **Scripts chargés**                 | Peu ou pas de JS, pas de `main.js`/`vendor.js`   | Charge `main.js`, `runtime.js`, `polyfills.js`, etc.    |
+| **Rendu du contenu**                | HTML statique, traitement manuel                 | Interpolation et sanitisation automatiques d’Angular    |
+| **Interaction API**                 | Rare, logique simple                             | XHR/REST systématiques pour toutes actions              |
 
