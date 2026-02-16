@@ -115,10 +115,7 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 4. CSP Bypass :star::star::star::star:
 > Effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/#autorisation-du-javascript-inline-unsafe-inline) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
 
-5. HTTP-Header XSS :star::star::star::star:
-> Effectuer une attaque XSS persistée via un en-tête HTTP 
-
-6. Server-side XSS Protection :star::star::star::star: 
+5. Server-side XSS Protection :star::star::star::star: 
 > Effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
 
 > 🔍 Piste : la plateforme d'analyse de code Snyk a detecté une vulnérabilité XSS parmi les dépendances du projet (pakcage.json : sanitize-html@1.4.2). Cette vulnérabilité a notamment fait l'objet d'une [issue sur le dépôt github](https://github.com/apostrophecms/sanitize-html/issues/29).  
