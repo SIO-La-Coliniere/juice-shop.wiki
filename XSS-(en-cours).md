@@ -6,9 +6,11 @@ Cross‑Site Scripting (XSS) est une famille de vulnérabilités où une applica
 
 On distingue trois formes principales :
 
-XSS réfléchi : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
-XSS stocké : le script est persisté(stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère ke script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
-XSS DOM‑based : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
+- attaque XSS réfléchie : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
+
+- attaque XSS stockée : le script est persisté(stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère le script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
+
+- attaque XSS DOM‑based : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
 
 ## 📘 Enunérer les cas où la vulnérabilité apparaît  : 
 - l'application réagit à une entrée utilisateur (saisie dans un champ de formulaire, en-tête HTTP, paramètre d'URL,...)
@@ -36,9 +38,9 @@ Cela peut donc se traduire par :
 
 
 # 🧪 Tester/Observer/Analyser 
-## Proposer des payloads à utiliser :
+## Proposer des charges utiles (payloads) à utiliser :
 
-💡Rappel : les payloads présentés ci-dessous peuvent être injectés comme valeur de champ soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé).
+**💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
 
 ### 📦  Structure générale d'un payload XSS
 
@@ -72,9 +74,20 @@ Selon le contexte d’injection (HTML, attribut, JS, CSS, URL), les vecteurs dif
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
 
 ## 📣 Présentation du défi
+Il existe plusieurs défis XSS (ordre croissant de difficultés).
+
+* DOM XSS :star:: réaliser une attaque DOM XSS
+* (Bonus Payload :star::) 
+* Reflected XSS :star::star:: réaliser une attaque XSS réflechie
+* API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_
+* Client-side XSS Protection :star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté client
+* CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/).
+* HTTP-Header XSS :star::star::star::star: : effectuer une attaque XSS persistée via un en-tête HTTP 
+* Server-side XSS Protection :star::star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
+* Video XSS :star::star::star::star::star::star:: effectuer une attaque XSS en embarquant la charge utile dans une vidéo
 
 ## 🏆 Résolution du défi
 Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
-* 🔍 La démarche d’exploitation : payloads utilisés et résultats obtenus (avec preuves/captures)
+* 🔍 La démarche d’exploitation : pour chacun des défis relevés payloads utilisés et résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
