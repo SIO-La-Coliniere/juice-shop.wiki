@@ -41,7 +41,7 @@ Cela peut donc se traduire par :
 ## 💡 Astuces 
 * Les payloads présentés ci-dessous (et parfois fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)
 
-* Les tests nécessitent parfois l'utilisation d'un compte légitime (le Token Bearer peut être récupéré via une connexion réussie sur le site)
+* Les tests nécessitent parfois l'utilisation d'un compte légitime (le Token Bearer peut être récupéré via une connexion réussie sur le site ou via une requête API)
 
 ## Proposer des charges utiles (payloads) à utiliser :1st_place_medal: 
 
@@ -75,7 +75,8 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 ### 🚫 payload(s) dangereux 
 
 - Balise `<script>` / événement `inline` qui déclenche une exécution JavaScript (PoC).
-`<iframe src="javascript:alert('xss')">`
+`<iframe src="javascript:alert('xss')">` 
+_(selon le vecteur d'attaque, il peut être nécessaire d'échapper les caractères " en utilisant le \)_
 
 - URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
 `<iframe src="javascript:alert('xss')">`
