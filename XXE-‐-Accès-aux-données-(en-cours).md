@@ -158,7 +158,7 @@ Dans Juice Shop, la cible est l’endpoint d’**import de panier**.
 
 ## 🏆 Résolution du défi
 Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
-* 🔍 La démarche d’exploitation : payloads utilisés et résultats obtenus (avec preuves/captures)
+* 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
 
