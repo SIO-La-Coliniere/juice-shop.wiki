@@ -38,12 +38,9 @@ Cela peut donc se traduire par :
 
 
 # 🧪 Tester/Observer/Analyser 
-## 💡 Astuces 
-* Les payloads présentés ci-dessous (et parfois fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)
+## Proposer des charges utiles (payloads) à utiliser :
 
-* Les tests nécessitent parfois l'utilisation d'un compte légitime (le Token Bearer peut être récupéré via une connexion réussie sur le site ou via une requête API)
-
-## Proposer des charges utiles (payloads) à utiliser :1st_place_medal: 
+**💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
 
 ### 📦  Structure générale d'un payload XSS
 L’OWASP rappelle que les XSS peuvent se produire même sans balise `<script>` .
@@ -75,8 +72,7 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 ### 🚫 payload(s) dangereux 
 
 - Balise `<script>` / événement `inline` qui déclenche une exécution JavaScript (PoC).
-`<iframe src="javascript:alert('xss')">` 
-_(selon le vecteur d'attaque, il peut être nécessaire d'échapper les caractères " en utilisant le \)_
+`<iframe src="javascript:alert('xss')">`
 
 - URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
 `<iframe src="javascript:alert('xss')">`
@@ -84,6 +80,9 @@ _(selon le vecteur d'attaque, il peut être nécessaire d'échapper les caractè
 - Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (`innerHTML`, `location.hash`, etc.).
 
 ## ✅ Proposer une liste de vérification à réaliser (optionnel)
+
+# 🏱 Attendus du pentest
+
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
 
 :black_square_button: Détecter la réflexion brute
@@ -94,13 +93,12 @@ OWASP Juice Shop est une application volontairement vulnérable, riche en scéna
 
 :black_square_button: Identifier les filtres naïfs (suppression, Regex simple, blacklist).
 
-# 🏱 Attendus du pentest
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
 
 * DOM XSS :star:: réaliser une attaque DOM XSS
 * Reflected XSS :star::star:: réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
-* API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_
+* API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
 * Client-side XSS Protection :star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté client
 * CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/).
 * HTTP-Header XSS :star::star::star::star: : effectuer une attaque XSS persistée via un en-tête HTTP 
@@ -113,5 +111,5 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
 
-# :books: Sources et pour aller plus loin :
+# Sources et pour aller plus loin :
 - [Attaques DOM-based XSS](https://www.vaadata.com/blog/fr/attaques-dom-based-xss-principes-impacts-exploitations-et-bonnes-pratiques-securite/)
