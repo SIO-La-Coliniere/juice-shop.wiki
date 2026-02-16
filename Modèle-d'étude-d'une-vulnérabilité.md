@@ -25,3 +25,5 @@ Déposer sur votre branche, un fichier au format markdown portant le nom de la v
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau du code. Si ces dernières ont été implémentées, indiqué la référence du commit associé à la modification du code.
 * 📝 Un retour d’expérience : ce qui est à retenir
+
+# :books: Sources et pour aller plus loin :
