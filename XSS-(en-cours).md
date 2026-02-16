@@ -30,10 +30,10 @@ Cela peut donc se traduire par :
 # 🧭 Cartographier
 ## Donner des pistes sur ce qu’il faut chercher à analyser dans l’application
 * Points d'entrée de l'interface  : champs de recherche, de formulaires, de profil, d’upload ; paramètres d’URL
-* Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme Insomnia, ou en ligne de commande avec curl)
+* Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme `Insomnia`, ou en ligne de commande avec `curl`)
 * Zones de réflexion : tout endroit où l’entrée utilisateur est affichée (texte, attributs HTML, valeurs d’input, titres, messages d’erreur).
-* Manipulations DOM côté client: recherche d'éléments à risques comme innerHTML, document.write, eval, ... sans encodage. 
-* Vérification de la configuration et du comportement des en‑têtes : redirections, messages d’erreur, pages accessibles après authentification, en-tête CSP ([Content Security Policy](https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CSP)).
+* Manipulations DOM côté client: recherche d'éléments à risques comme `innerHTML`, `document.write`, `eval`, ... sans encodage. 
+* Vérification de la configuration et du comportement des en‑têtes : redirections, messages d’erreur, pages accessibles après authentification, en-tête CSP ([Content Security Policy](https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/CSP) via la directive `script-src`).
 * Stockage côté serveur : endpoints acceptant et stockant du contenu (feedback, reviews, profile updates).
 
 
@@ -101,7 +101,7 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 * DOM XSS :star:: réaliser une attaque DOM XSS
 * Reflected XSS :star::star:: réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
 * API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
-* CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy]  (https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
+* CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/#autorisation-du-javascript-inline-unsafe-inline) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
 * HTTP-Header XSS :star::star::star::star: : effectuer une attaque XSS persistée via un en-tête HTTP 
 * Server-side XSS Protection :star::star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
 * Video XSS :star::star::star::star::star::star:: effectuer une attaque XSS en embarquant la charge utile dans une vidéo
