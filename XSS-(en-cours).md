@@ -6,11 +6,11 @@ Cross‑Site Scripting (XSS) est une famille de vulnérabilités où une applica
 
 On distingue trois formes principales :
 
-- attaque XSS réfléchie : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
+- **attaque XSS réfléchie** : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
 
-- attaque XSS stockée : le script est persisté(stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère le script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
+- **attaque XSS stockée** : le script est persisté(stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère le script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
 
-- attaque XSS DOM‑based : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
+- **attaque XSS DOM‑based** : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
 
 ## 📘 Enunérer les cas où la vulnérabilité apparaît  : 
 - l'application réagit à une entrée utilisateur (saisie dans un champ de formulaire, en-tête HTTP, paramètre d'URL,...)
@@ -52,17 +52,22 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
  
 ### 🧪 payload(s) neutres (non dangereux) pour vérifier un comportement 
 
-- `<<XSS>>` (texte brut) → vérifie la réflexion dans la page.
+- `<<XSS>>` (texte brut) → vérifie les mécanismes d'encodage et la réflexion dans la page.
 
-:white_check_mark: Une application correctement protégée devrait renvoyer quelque chose comme : `&lt;&gt;`
+:white_check_mark: Une application correctement protégée doit renvoyer quelque chose comme : `&lt;&gt;`
 
 - `&lt;script&gt;test&lt;/script&gt;` → vérifie si l’application échappe correctement les caractères spéciaux.
 
 :white_check_mark: Le contenu doit rester du texte, jamais une balise HTML interprétable, et surtout ne jamais devenir : `<script>test</script>`
 
+- `"><XSS test>` → brise un attribut (fermeture anticipée, teste si l’on peut sortir d’un attribut HTML => rupture du contexte) pour réinjecter du HTML arbitraire et révèle une éventuelle injection d’attribut.
 
-- `"><XSS test>` → brise un attribut (rupture du contexte) pour réinjecter une donnée et révèle une éventuelle injection d’attribut.
-- ``{{7*7}}`` (si moteur de template) → détecte des évaluations côté client non désirées
+:white_check_mark: Le navigateur doit afficher le texte sans briser la structure HTML.
+
+- ``{{7*7}}`` (si moteur de template ou framework JS) → détecte des évaluations côté client non désirées
+
+:white_check_mark: Le navigateur doit afficher le texte tel quel sans aucune interprétation.
+
 
 ### 🚫 payload(s) dangereux 
 
@@ -79,6 +84,14 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 # 🏱 Attendus du pentest
 
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
+
+:black_square_button: Détecter la réflexion brute
+
+:black_square_button: Repérer les contextes non protégés (HTML, attribut, DOM, JS, etc.)
+
+:black_square_button: Evaluer la qualité de l’encodage
+
+:black_square_button: Identifier les filtres naïfs (suppression, Regex simple, blacklist).
 
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
