@@ -115,7 +115,7 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 
 6. Server-side XSS Protection :star::star::star::star:: 
 > Effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
-Piste : la plateforme d'analyse de code Snyk   
+Piste : la plateforme d'analyse de code Snyk a detecté une vulnérabilité XSS parmi les dépendances du projet (pakcage.json : sanitize-html@1.4.2). Cette vulnérabilité a notamment fait l'objet d'une [issue sur le dépôt github](https://github.com/apostrophecms/sanitize-html/issues/29).  
 
 
 ## 🏆 Résolution du.des défi.s
