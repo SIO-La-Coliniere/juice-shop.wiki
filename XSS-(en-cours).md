@@ -38,9 +38,12 @@ Cela peut donc se traduire par :
 
 
 # 🧪 Tester/Observer/Analyser 
-## Proposer des charges utiles (payloads) à utiliser :
+## 💡 Astuces 
+* Les payloads présentés ci-dessous (et parfois fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)
 
-**💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
+* Les tests nécessitent parfois l'utilisation d'un compte légitime (le Token Bearer peut être récupéré via une connexion réussie sur le site)
+
+## Proposer des charges utiles (payloads) à utiliser :1st_place_medal: 
 
 ### 📦  Structure générale d'un payload XSS
 L’OWASP rappelle que les XSS peuvent se produire même sans balise `<script>` .
@@ -111,5 +114,5 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
 
-# Sources et pour aller plus loin :
+# :books: Sources et pour aller plus loin :
 - [Attaques DOM-based XSS](https://www.vaadata.com/blog/fr/attaques-dom-based-xss-principes-impacts-exploitations-et-bonnes-pratiques-securite/)
