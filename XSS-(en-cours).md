@@ -50,34 +50,36 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 - Vecteur événement (`onerror`, `onclick`, etc.)
 - Vecteur DOM (données injectées puis écrites via des fonctions sensibles comme `innerHTML`, `outerHTML`, `document.write`, etc.)
  
-### 🧪 payload(s) neutres (non dangereux) pour vérifier un comportement 
+### 🧪 Exemples de payload(s) neutres (non dangereux) pour vérifier un comportement 
 
-- `<<XSS>>` (texte brut) → vérifie les mécanismes d'encodage et la réflexion dans la page.
+> <<XSS>>` (texte brut) → vérifie les mécanismes d'encodage et la réflexion dans la page.
 
 :white_check_mark: Une application correctement protégée doit renvoyer quelque chose comme : `&lt;&gt;`
 
-- `&lt;script&gt;test&lt;/script&gt;` → vérifie si l’application échappe correctement les caractères spéciaux.
+> `&lt;script&gt;test&lt;/script&gt;` → vérifie si l’application échappe correctement les caractères spéciaux.
 
 :white_check_mark: Le contenu doit rester du texte, jamais une balise HTML interprétable, et surtout ne jamais devenir : `<script>test</script>`
 
-- `"><XSS test>` → brise un attribut (fermeture anticipée, teste si l’on peut sortir d’un attribut HTML => rupture du contexte) pour réinjecter du HTML arbitraire et révèle une éventuelle injection d’attribut.
+> `"><XSS test>` → brise un attribut (fermeture anticipée, teste si l’on peut sortir d’un attribut HTML => rupture du contexte) pour réinjecter du HTML arbitraire et révèle une éventuelle injection d’attribut.
 
 :white_check_mark: Le navigateur doit afficher le texte sans briser la structure HTML.
 
-- ``{{7*7}}`` (si moteur de template ou framework JS) → détecte des évaluations côté client non désirées
+> ``{{7*7}}`` (si moteur de template ou framework JS) → détecte des évaluations côté client non désirées
 
 :white_check_mark: Le navigateur doit afficher le texte tel quel sans aucune interprétation.
 
 
-### 🚫 payload(s) dangereux 
+### 🚫 Exemples de payload(s) dangereux 
 
-- Balise `<script>` / événement `inline` qui déclenche une exécution JavaScript (PoC).
+> Balise `<script>` / événement `inline` qui déclenche une exécution JavaScript (PoC).
+
 `<iframe src="javascript:alert('xss')">`
 
-- URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
-`<iframe src="javascript:alert('xss')">`
+> URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
 
-- Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (`innerHTML`, `location.hash`, etc.).
+`<iframe src="javascript:alert('xss')">` → _L’élément <iframe …> est injecté dans le DOM_
+
+> Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (`innerHTML`, `location.hash`, etc.).
 
 ## ✅ Proposer une liste de vérification à réaliser (optionnel)
 
@@ -99,7 +101,6 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 * DOM XSS :star:: réaliser une attaque DOM XSS
 * Reflected XSS :star::star:: réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
 * API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
-* Client-side XSS Protection :star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté client
 * CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/).
 * HTTP-Header XSS :star::star::star::star: : effectuer une attaque XSS persistée via un en-tête HTTP 
 * Server-side XSS Protection :star::star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
