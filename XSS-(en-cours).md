@@ -8,7 +8,7 @@ On distingue trois formes principales :
 
 - **attaque XSS réfléchie** : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
 
-- **attaque XSS stockée** : le script est persisté(stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère le script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
+- **attaque XSS stockée** : le script est persisté (stocké) côté serveur (base de données, forum, journal d'activité, etc.). La victime récupère le script malveillant depuis le serveur lorsqu'elle accède aux informations stockées. 
 
 - **attaque XSS DOM‑based** : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
 
@@ -110,3 +110,6 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
+
+# Sources et pour aller plus loin :
+- [Attaques DOM-based XSS](https://www.vaadata.com/blog/fr/attaques-dom-based-xss-principes-impacts-exploitations-et-bonnes-pratiques-securite/)
