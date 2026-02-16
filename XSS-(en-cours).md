@@ -101,7 +101,7 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 * DOM XSS :star:: réaliser une attaque DOM XSS
 * Reflected XSS :star::star:: réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
 * API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
-* CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy]  (https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home).
+* CSP Bypass :star::star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy]  (https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
 * HTTP-Header XSS :star::star::star::star: : effectuer une attaque XSS persistée via un en-tête HTTP 
 * Server-side XSS Protection :star::star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
 * Video XSS :star::star::star::star::star::star:: effectuer une attaque XSS en embarquant la charge utile dans une vidéo
