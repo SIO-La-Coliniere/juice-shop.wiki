@@ -75,15 +75,17 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 
 `<iframe src="javascript:alert('xss')">`
 
-> URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
+> URL javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
 
 `<iframe src="javascript:alert('xss')">` → _L’élément <iframe …> est injecté dans le DOM_
 
 > Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (`innerHTML`, `location.hash`, etc.).
 
-## ✅ Proposer une liste de vérification à réaliser (optionnel)
+> Combinaison de plusieurs techniques : rupture de contexte + script inline + URL Javascript
+`<<script>Test</script>iframe src="javascript:alert(`xss`)">` 
 
-# 🏱 Attendus du pentest
+
+## ✅ Proposer une liste de vérification à réaliser (optionnel)
 
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
 
@@ -95,10 +97,13 @@ OWASP Juice Shop est une application volontairement vulnérable, riche en scéna
 
 :black_square_button: Identifier les filtres naïfs (suppression, Regex simple, blacklist).
 
+# 🏱 Attendus du pentest
+
+
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
 
-1. DOM XSS :star:: 
+1. DOM XSS :star:
 > Réaliser une attaque DOM XSS
 
 2. Reflected XSS :star::star: 
@@ -113,9 +118,10 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 5. HTTP-Header XSS :star::star::star::star:
 > Effectuer une attaque XSS persistée via un en-tête HTTP 
 
-6. Server-side XSS Protection :star::star::star::star:: 
+6. Server-side XSS Protection :star::star::star::star: 
 > Effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
-Piste : la plateforme d'analyse de code Snyk a detecté une vulnérabilité XSS parmi les dépendances du projet (pakcage.json : sanitize-html@1.4.2). Cette vulnérabilité a notamment fait l'objet d'une [issue sur le dépôt github](https://github.com/apostrophecms/sanitize-html/issues/29).  
+
+> 🔍 Piste : la plateforme d'analyse de code Snyk a detecté une vulnérabilité XSS parmi les dépendances du projet (pakcage.json : sanitize-html@1.4.2). Cette vulnérabilité a notamment fait l'objet d'une [issue sur le dépôt github](https://github.com/apostrophecms/sanitize-html/issues/29).  
 
 
 ## 🏆 Résolution du.des défi.s
