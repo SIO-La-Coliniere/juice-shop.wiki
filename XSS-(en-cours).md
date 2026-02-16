@@ -83,9 +83,6 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 - Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (`innerHTML`, `location.hash`, etc.).
 
 ## ✅ Proposer une liste de vérification à réaliser (optionnel)
-
-# 🏱 Attendus du pentest
-
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
 
 :black_square_button: Détecter la réflexion brute
@@ -96,6 +93,7 @@ OWASP Juice Shop est une application volontairement vulnérable, riche en scéna
 
 :black_square_button: Identifier les filtres naïfs (suppression, Regex simple, blacklist).
 
+# 🏱 Attendus du pentest
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
 
