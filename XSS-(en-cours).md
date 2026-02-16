@@ -98,13 +98,25 @@ OWASP Juice Shop est une application volontairement vulnérable, riche en scéna
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
 
-* DOM XSS :star:: réaliser une attaque DOM XSS
-* Reflected XSS :star::star:: réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
-* API-only XSS :star::star::star:: effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
-* CSP Bypass :star::star::star::star:: effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/#autorisation-du-javascript-inline-unsafe-inline) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
-* HTTP-Header XSS :star::star::star::star: : effectuer une attaque XSS persistée via un en-tête HTTP 
-* Server-side XSS Protection :star::star::star::star:: effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
-* Video XSS :star::star::star::star::star::star:: effectuer une attaque XSS en embarquant la charge utile dans une vidéo
+1. DOM XSS :star:: 
+> Réaliser une attaque DOM XSS
+
+2. Reflected XSS :star::star: 
+> Réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
+
+3. API-only XSS :star::star::star:
+> Effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
+
+4. CSP Bypass :star::star::star::star:
+> Effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/#autorisation-du-javascript-inline-unsafe-inline) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
+
+5. HTTP-Header XSS :star::star::star::star:
+> Effectuer une attaque XSS persistée via un en-tête HTTP 
+
+6. Server-side XSS Protection :star::star::star::star:: 
+> Effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
+Piste : la plateforme d'analyse de code Snyk   
+
 
 ## 🏆 Résolution du.des défi.s
 Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
