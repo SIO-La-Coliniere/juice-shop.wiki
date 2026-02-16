@@ -18,9 +18,9 @@
 
 # 🏱 Attendus du pentest
 
-## 📣 Présentation du défi
+## 📣 Présentation du.des défi.s
 
-## 🏆 Résolution du défi
+## 🏆 Résolution du.des défi.s
 Déposer sur votre branche, un fichier au format markdown portant le nom de la vulnérabilité et correspondant au compte rendu de l'activité de pentest qui précise :
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau du code. Si ces dernières ont été implémentées, indiqué la référence du commit associé à la modification du code.
