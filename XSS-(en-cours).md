@@ -43,30 +43,36 @@ Cela peut donc se traduire par :
 **💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
 
 ### 📦  Structure générale d'un payload XSS
-
-Selon le contexte d’injection (HTML, attribut, JS, CSS, URL), les vecteurs diffèrent :
+L’OWASP rappelle que les XSS peuvent se produire même sans balise `<script>` .
+Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteurs diffèrent :
 - Vecteur HTML (injection de balise/attribut)
 - Vecteur URL (code javascript ou données non fiables insérées dans un lien) 
-- Vecteur événement (onerror, onclick, etc.)
-- Vecteur DOM (données injectées puis écrites via des fonctions sensibles comme innerHTML, outerHTML, document.write, etc.)
+- Vecteur événement (`onerror`, `onclick`, etc.)
+- Vecteur DOM (données injectées puis écrites via des fonctions sensibles comme `innerHTML`, `outerHTML`, `document.write`, etc.)
  
 ### 🧪 payload(s) neutres (non dangereux) pour vérifier un comportement 
 
 - `<<XSS>>` (texte brut) → vérifie la réflexion dans la page.
+
+:white_check_mark: Une application correctement protégée devrait renvoyer quelque chose comme : `&lt;&gt;`
+
 - `&lt;script&gt;test&lt;/script&gt;` → vérifie si l’application échappe correctement les caractères spéciaux.
-- `"><XSS test>` → brise un attribut et révèle une éventuelle injection d’attribut.
+
+:white_check_mark: Le contenu doit rester du texte, jamais une balise HTML interprétable, et surtout ne jamais devenir : `<script>test</script>`
+
+
+- `"><XSS test>` → brise un attribut (rupture du contexte) pour réinjecter une donnée et révèle une éventuelle injection d’attribut.
 - ``{{7*7}}`` (si moteur de template) → détecte des évaluations côté client non désirées
 
 ### 🚫 payload(s) dangereux 
 
-- Balise <script> / événement inline qui déclenche une exécution JavaScript (PoC).
-
+- Balise `<script>` / événement `inline` qui déclenche une exécution JavaScript (PoC).
 `<iframe src="javascript:alert('xss')">`
 
 - URI javascript: dans des attributs de navigation (href, src) quand autorisé par le contexte.
 `<iframe src="javascript:alert('xss')">`
 
-- Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (innerHTML, location.hash, etc.).
+- Payloads DOM‑based visant des points où l’appli écrit dans le DOM avec des données non fiabilisées (`innerHTML`, `location.hash`, etc.).
 
 ## ✅ Proposer une liste de vérification à réaliser (optionnel)
 
