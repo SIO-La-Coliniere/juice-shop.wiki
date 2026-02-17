@@ -34,3 +34,11 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
 
 3. Base de données : [SQLite](https://www.sqlite.org/)
   * Sequelize et finale-rest servent de couche d'abstraction
+
+# Trucs et Astuces
+
+* Exploiter les **DevTools** à fond : fonctionnalité de recherche pour explorer le code, onglet Réseau pour observer le trafic, décortiquer les Responses,... 
+* Les **charges utiles **(payloads) fournies en exemple dans les défis peuvent être injectés : 
+     - comme valeur dans une URL, un champ de saisie,... 
+     - via l'**interface web **
+     - ou via l'appel à des **points de terminaison d'API** (le mécanisme de sécurisation côté client étant alors outrepassé).
