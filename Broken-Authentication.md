@@ -87,7 +87,7 @@ L'application Juice Shop propose plusieurs défis liés à Broken Authentication
 2. Reset Jim’s Password ⭐⭐⭐ : "Commentaires et question de sécurité : si tu n'as pas la REF..."
 > Réinitialiser le mot de passe de Jim _via la fonction « Mot de passe oublié » en répondant honnêtement à sa question de sécurité_.
 
-    _Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_the_password_of_bjoerns_owasp_account_via_the_forgot_password_mechanism) et [Reset Bender's Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_benders_password_via_the_forgot_password_mechanism)_
+_Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_the_password_of_bjoerns_owasp_account_via_the_forgot_password_mechanism) et [Reset Bender's Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_benders_password_via_the_forgot_password_mechanism)_
 
 3. [GDPR Data Erasure](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_chris_erased_user_account) ⭐⭐⭐ : "Tout est une question de date : la suppression laisse une trace temporelle" 
 > Se connecter avec le compte utilisateur effacé de Chris en utilisant une injection SQL pour récupérer son email.
