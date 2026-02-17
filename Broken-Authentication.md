@@ -40,7 +40,7 @@ Une application vulnérable permet des attaques telles que le bourrage d'identif
 💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé).
 
 ### 📦 Structure générale d'un payload
-`' OR 1=1--`
+Compromettre l'authentification repose souvent sur la corruption du **formulaire de login** notamment au niveau de la requête à la base de la vérification des crédentials. 
 
 ### 🧪 Exemples de payload(s) neutres (non dangereux) pour vérifier un comportement
 
