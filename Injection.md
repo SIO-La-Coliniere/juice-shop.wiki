@@ -73,6 +73,7 @@ source : [portswigger](https://portswigger.net/web-security/sql-injection)
 
 `' UNION SELECT @@version--` : version de la base de données en MySQL
 
+> Etude de la base de données système
 
 `' UNION SELECT '1'--` 
 
