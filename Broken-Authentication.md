@@ -69,10 +69,13 @@ Mot de passe “par défaut” est généré lors d’un login OAuth Google (ana
 
 
 ## Liste de vérification
-🔲 Injection possible ?
-🔲 Messages d’erreur révélateurs ?
-🔲 Compte administrateur accessible ?
-🔲 Mots de passe faibles ?
+🔲 Détecter si une injection est possible 
+
+🔲 Analyser les messages d’erreur afin d'identifier un aspect révélateur
+
+🔲 Tester l'accès au compte administrateur
+
+🔲 Tester les mots de passe afin de percevoir leur complexité
 
 # 🏱 Attendus du pentest
 ## 📣 Présentation des défis
