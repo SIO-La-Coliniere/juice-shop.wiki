@@ -101,7 +101,7 @@ _Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/co
 6. Reset Morty’s password 
 > Rediger/compléter/analyser le [script](https://gist.github.com/philly-vanilly/70cd34a7686e4bb75b08d3caa1f6a820) permettant de ... via the Forgot Password mechanism
 
-7. Two Factor Authentication ⭐⭐⭐⭐⭐ : "Trop facile, une fois la clé OTP exposée !"
+7. [Two Factor Authentication](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_solve_the_2fa_challenge_for_user_wurstbrot) ⭐⭐⭐⭐⭐ : "Trop facile, une fois la clé OTP exposée !"
 > Résoudre le problème d'authentification à deux facteurs pour l'utilisateur « wurstbrot ». _(Désactiver, contourner ou modifier ses paramètres d'authentification à deux facteurs ne constitue pas une solution.)_
 
 ## 🏆 Résolution du.des défi.s
