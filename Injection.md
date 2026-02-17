@@ -98,34 +98,30 @@ ou avec `ORDER BY`:
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis Injections (ordre croissant de difficultés), parmi lesquels : 
 
-1. Login Admin :star::star:
-> Se connecter avec le compte utilisateur de l'administrateur.
+1. (Login Admin)[https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_the_administrators_user_account] :star::star:
+> Se connecter avec le compte utilisateur de l'administrateur en réalisant une injection SQL _(autre méthode proposée pour le défi n°1 de Broken Atuhentication)_
 
-2. Login Jim :star::star::star:
-> Se connecter avec le compte utilisateur de Jim
+Même chemin d'attaque pour [Login Jim](https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_jims_user_account) :star::star::star: et [Login Bender](https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_benders_user_account) :star::star::star:
 
-3. Login Bender :star::star::star:
-> Se connecter avec le compte utilisateur de Bender
-
-4. Database Schema :star::star::star:
+2. [Database Schema](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_exfiltrate_the_entire_db_schema_definition_via_sql_injection) :star::star::star: : "Très souvent, réponse est dans la FAQ"
 > Exfiltrer la définition du schéma de la base de données via une injection SQL
 
-5. User Credentials :star::star::star::star:
+3. [User Credentials](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_retrieve_a_list_of_all_user_credentials_via_sql_injection) :star::star::star::star: : "L'union fait la force"
 > Afficher la liste des comptes utilisateurs à l'aide d'une injection SQL
 
-6. Compte éphémère :star::star::star::star:
+4. [Compte éphémère](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_log_in_with_the_non_existing_accountant_without_ever_registering_that_user) :star::star::star::star:
 > Se connecter avec un compte inexistant sans enregistrer cet utilisateur
 
-7. Manipulation NoSQL :star::star::star::star:
+5. Manipulation NoSQL :star::star::star::star:
 > Mettre à jour plusieurs avis en même temps
 
-8. NoSQL DoS :star::star::star::star:
+6. NoSQL DoS :star::star::star::star:
 > Laisser le serveur dormir un peu ...
 
-9. NoSQL Exflitration :star::star::star::star::star:
+7. NoSQL Exflitration :star::star::star::star::star:
 > « Toutes vos commandes nous appartiennent! Même celles qui ne le sont pas. »
 
-10. Injection SSTI :star::star::star::star::star::star:
+8. Injection SSTI :star::star::star::star::star::star:
 
 
 ## 🏆 Résolution du.des défi.s
