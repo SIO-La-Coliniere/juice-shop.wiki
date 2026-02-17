@@ -54,10 +54,13 @@ Les tests « neutres » suivants servent à observer : messages d’erreur, 
 **Vecteur d'attaque : injection SQL sur le formulaire de connexion**
 
 `' OR 1=1--` : Bypass d’authentification par tautologie ; court-circuite la condition d'authentification si la requête est vulnérable
+
 `admin@juice-sh.op'--` : cible directement un compte connu via commentaire SQL
 
 **Faille dans le mécanisme d'authentification OAuth Google utilisé**
+
 Mot de passe “par défaut” est généré lors d’un login OAuth Google (analyse du code nécessaire).
+
 <img width="701" height="331" alt="image" src="https://github.com/user-attachments/assets/de9ab23e-c2c8-4c17-81cf-184ae142c762" />
 
 
