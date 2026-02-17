@@ -53,7 +53,7 @@ Les tests « neutres » suivants servent à observer : messages d’erreur, 
 
 **Vecteur d'attaque : injection SQL sur le formulaire de connexion**
 
-`' OR 1=1--` : Bypass d’authentification par tautologie ; court-circuite la condition d'authentification si la requête est vulnérable
+`' OR 1=1--` : bypass d’authentification par tautologie ; court-circuite la condition d'authentification si la requête est vulnérable
 
 `admin@juice-sh.op'--` : cible directement un compte connu via commentaire SQL
 
@@ -65,10 +65,10 @@ Mot de passe “par défaut” est généré lors d’un login OAuth Google (ana
 
 
 ## Liste de vérification
-- [ ] Injection possible ?
-- [ ] Messages d’erreur révélateurs ?
-- [ ] Compte administrateur accessible ?
-- [ ] Mots de passe faibles ?
+🔲 Injection possible ?
+🔲 Messages d’erreur révélateurs ?
+🔲 Compte administrateur accessible ?
+🔲 Mots de passe faibles ?
 
 # 🏱 Attendus du pentest
 ## 📣 Présentation des défis
