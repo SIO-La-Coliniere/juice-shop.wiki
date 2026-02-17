@@ -85,7 +85,7 @@ Selon le contexte d’injection (HTML, événements, URL, DOM, etc.), les vecteu
 `<<script>Test</script>iframe src="javascript:alert(`xss`)">` 
 
 
-## ✅ Proposer une liste de vérification à réaliser (optionnel)
+## ✅ Liste de vérification à réaliser 
 
 OWASP Juice Shop est une application volontairement vulnérable, riche en scénarios XSS (y compris DOM XSS) pour l’apprentissage.
 
