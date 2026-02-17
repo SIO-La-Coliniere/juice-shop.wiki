@@ -42,3 +42,4 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
      - comme valeur dans une URL, un champ de saisie,... 
      - via l'**interface web**
      - ou via l'appel à des **points de terminaison d'API** (le mécanisme de sécurisation côté client étant alors outrepassé).
+* L'application dispose d'une page d'administration qui vous sera très utile pour résoudre les challenges : commencer par cette quête :)
