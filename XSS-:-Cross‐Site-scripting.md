@@ -1,6 +1,6 @@
 # 🧩 Contextualiser
 
-## 🔍 Présenter la vulnérabilité étudiée (description et principe)
+## 🔍 Présentation de la vulnérabilité étudiée (description et principe)
 
 Cross‑Site Scripting (XSS) est une famille de vulnérabilités où une application web renvoie du contenu non fiable dans une page, permettant l’exécution de code (souvent JavaScript) dans le navigateur de la victime avec le contexte de confiance du site. 
 
@@ -12,12 +12,12 @@ On distingue trois formes principales :
 
 - **attaque XSS DOM‑based** : la vulnérabilité réside au niveau du code-côté client (JavaScript) lorsque le DOM du navigateur de la victime est modifié avec des données non fiables.
 
-## 📘 Enunérer les cas où la vulnérabilité apparaît  : 
+## 📘 Cas où la vulnérabilité apparaît  : 
 - l'application réagit à une entrée utilisateur (saisie dans un champ de formulaire, en-tête HTTP, paramètre d'URL,...)
 - l'application restitue une information à l'utilisateur (en provenance de la base de données par exemple)
 - du code Javascript côté client s'exécute et manipule le DOM.  
 
-## 🎯 Indiquer ce que permet la vulnérabilité (impacts possibles en contexte réel)
+## 🎯 Ce que permet la vulnérabilité (impacts possibles en contexte réel)
 La variété des attaques XSS est quasi illimitée ; elles consistent généralement à transmettre à l'attaquant, des données privées telles que des cookies ou d'autres informations de session, à rediriger la victime vers un contenu web contrôlé par l'attaquant, ou à effectuer d'autres opérations malveillantes sur la machine de l'utilisateur en se faisant passer pour le site vulnérable.
 
 Cela peut donc se traduire par : 
@@ -28,7 +28,7 @@ Cela peut donc se traduire par :
 - Dégradation de la confiance utilisateur et compromission d’intégrité des pages.
 
 # 🧭 Cartographier
-## Donner des pistes sur ce qu’il faut chercher à analyser dans l’application
+## Ce qu’il faut chercher à analyser dans l’application
 * Points d'entrée de l'interface  : champs de recherche, de formulaires, de profil, d’upload ; paramètres d’URL
 * Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme `Insomnia`, ou en ligne de commande avec `curl`)
 * Zones de réflexion : tout endroit où l’entrée utilisateur est affichée (texte, attributs HTML, valeurs d’input, titres, messages d’erreur).
@@ -38,7 +38,7 @@ Cela peut donc se traduire par :
 
 
 # 🧪 Tester/Observer/Analyser 
-## Proposer des charges utiles (payloads) à utiliser :
+## Exemples de charges utiles (payloads) à utiliser :
 
 **💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé)**.
 
@@ -97,8 +97,8 @@ OWASP Juice Shop est une application volontairement vulnérable, riche en scéna
 
 :black_square_button: Identifier les filtres naïfs (suppression, Regex simple, blacklist).
 
-# 🏱 Attendus du pentest
 
+# 🏱 Attendus du pentest
 
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
