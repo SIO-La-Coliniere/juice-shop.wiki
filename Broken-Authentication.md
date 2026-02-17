@@ -2,52 +2,64 @@
 
 ## 🔍 Présenter la vulnérabilité étudiée (description et principe)
 La vulnérabilité **Broken Authentication** regroupe l’ensemble des faiblesses permettant à un attaquant de compromettre le **mécanisme d’[authentification](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)** d’une application web.
+Au delà de la simple connexion à une application, les fonctionnalités liées à l'authentification couvre aussi le stockage des credentials, la récupération ou le changement de mot de passe.
 
 ## 📘 Enumérer les cas où la vulnérabilité apparaît
+
 Une faille **Broken Authentication** apparaît lorsqu’une application :
-- ne protège pas correctement les entrées du formulaire de connexion,
-- autorise des mots de passe par défaut, faibles ou connus, trop simples,
-- utilise des identifiants codés en dur,
-- ne limite pas les tentatives de connexion (absence de verrouillage de compte, de mécanisme de captcha,..)
-- expose des informations sur les utilisateurs ou des données sensibles (identifiants de session dans URL, jetons d'authentification, champ caché accessible au client,...)
-- propose des processus de modification ou de récupération d'identifiants et de mots de passe peu sécurisés
-- utilise un stockage faible pour les mots de passe (en clair, chiffrés ou faiblement hachés).
-- expose une API insuffisamment sécurisée : défaut de sécurisation des jetons (authenticité, expiration, signature,..) 
+- ne protège pas correctement les entrées du **formulaire de connexion**,
+- autorise des **mots de passe** par défaut, faibles ou connus, trop simples,
+- utilise des **identifiants** codés en dur,
+- ne limite pas les **tentatives de connexion** (absence de verrouillage de compte, de mécanisme de captcha,..),
+- expose des **informations sur les utilisateurs ou des données sensibles** (identifiants de session dans URL, jetons d'authentification, champ caché accessible au client,...),
+- dispose d'une mauvaise implémentation des **messages d'erreur**,
+- propose des **processus de modification ou de récupération d'identifiants et de mots de passe** peu sécurisés,
+- utilise un **stockage** faible pour les mots de passe (en clair, chiffrés ou faiblement hachés),
+- expose une **API insuffisamment sécurisée** : défaut de sécurisation des jetons (authenticité, expiration, signature,..). 
 
 Une application vulnérable permet des attaques telles que le bourrage d'identifiants, l'attaque par force brute,...
 
 ## 🎯 Impacts possibles
 - Compromission de comptes utilisateurs ou administrateurs,
-- vol ou altération de données,
-- prise de contrôle de session,
-- accès non autorisé à des fonctions sensibles.
+- Vol ou altération de données,
+- Prise de contrôle de session,
+- Accès non autorisé à des fonctions sensibles.
 
 # 🧭 Cartographier
-## Pistes d’analyse
-- Formulaire de connexion,
-- Mécanisme de récupération de mot de passe,
-- Messages d’erreurs,
-- Sessions et cookies,
-- Exposition d’identifiants dans des fichiers publics.
+## Ce qu’il faut chercher à analyser dans l’application :
+- Points d'entrée de l'interface : formulaire de connexion, paramètres des URL
+- Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme `Insomnia`, ou en ligne de commande avec `curl`)
+- La structure de la table contenant les utilisateurs
+- Mécanismes de récupération de mot de passe,
+- Messages d’erreurs.
 
 # 🧪 Tester / Observer / Analyser
 ## Payloads
-### Structure générale
-```
-' OR 1=1--
-```
+### 📦 Structure générale d'un payload
+`' OR 1=1--`
 
-### Payloads neutres
-```
-'
-' OR 'x'='x
-```
+### 🧪 Exemples de payload(s) neutres (non dangereux) pour vérifier un comportement
 
-### Payloads dangereux
-```
-' OR 1=1--
-admin@juice-sh.op'--
-```
+Les tests « neutres » suivants servent à observer : messages d’erreur, codes HTTP, logs, et différences de comportement, sans déclencher un accès non autorisé.
+
+`'` : permet de tester le caractère spécial pour sonder la validation (login email du formulaire de connexion) 
+
+`' OR 'x'='x` : vérification de l'interprétation de la chaîne dans une requête 
+
+`jim@juice-sh.op'--` : email avec commentaire SQL pour cartographier la surface 
+
+
+### 🚫 Exemples de payload(s) dangereux
+
+**Vecteur d'attaque : injection SQL sur le formulaire de connexion**
+
+`' OR 1=1--` : Bypass d’authentification par tautologie ; court-circuite la condition d'authentification si la requête est vulnérable
+`admin@juice-sh.op'--` : cible directement un compte connu via commentaire SQL
+
+**Faille dans le mécanisme d'authentification OAuth Google utilisé**
+Mot de passe “par défaut” est généré lors d’un login OAuth Google (analyse du code nécessaire).
+<img width="701" height="331" alt="image" src="https://github.com/user-attachments/assets/de9ab23e-c2c8-4c17-81cf-184ae142c762" />
+
 
 ## Liste de vérification
 - [ ] Injection possible ?
@@ -79,7 +91,7 @@ L'application Juice Shop propose plusieurs défis liés à Broken Authentication
 6. Reset Morty’s password 
 > Rediger/compléter/analyser le [script](https://gist.github.com/philly-vanilly/70cd34a7686e4bb75b08d3caa1f6a820) permettant de ... via the Forgot Password mechanism
 
-7. Two Factor Authentication ⭐⭐⭐⭐⭐
+7. Two Factor Authentication ⭐⭐⭐⭐⭐ : "Trop facile, une fois la clé OTP exposée !"
 > Résoudre le problème d'authentification à deux facteurs pour l'utilisateur « wurstbrot ». _(Désactiver, contourner ou modifier ses paramètres d'authentification à deux facteurs ne constitue pas une solution.)_
 
 ## 🏆 Résolution du.des défi.s
