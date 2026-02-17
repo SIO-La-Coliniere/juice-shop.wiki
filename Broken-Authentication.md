@@ -1,16 +1,20 @@
 # 🧩 Contextualiser
 
 ## 🔍 Présenter la vulnérabilité étudiée (description et principe)
-La vulnérabilité **Broken Authentication** regroupe l’ensemble des faiblesses permettant à un attaquant de compromettre le mécanisme d’authentification d’une application web.
+La vulnérabilité **Broken Authentication** regroupe l’ensemble des faiblesses permettant à un attaquant de compromettre le **mécanisme d’[authentification](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)** d’une application web.
 
 ## 📘 Enumérer les cas où la vulnérabilité apparaît
 Une faille **Broken Authentication** apparaît lorsqu’une application :
-- ne protège pas correctement les entrées du formulaire de login,
-- accepte des mots de passe faibles,
+- ne protège pas correctement les entrées du formulaire de connexion,
+- autorise des mots de passe par défaut, faibles ou connus, trop simples,
 - utilise des identifiants codés en dur,
-- ne limite pas les tentatives de connexion,
-- expose des informations sur les utilisateurs,
-- utilise un stockage faible pour les mots de passe.
+- ne limite pas les tentatives de connexion (absence de verrouillage de compte, de mécanisme de captcha,..)
+- expose des informations sur les utilisateurs ou des données sensibles (identifiants de session dans URL, jetons d'authentification, champ caché accessible au client,...)
+- propose des processus de modification ou de récupération d'identifiants et de mots de passe peu sécurisés
+- utilise un stockage faible pour les mots de passe (en clair, chiffrés ou faiblement hachés).
+- expose une API insuffisamment sécurisée : défaut de sécurisation des jetons (authenticité, expiration, signature,..) 
+
+Une application vulnérable permet des attaques telles que le bourrage d'identifiants, l'attaque par force brute,...
 
 ## 🎯 Impacts possibles
 - Compromission de comptes utilisateurs ou administrateurs,
@@ -90,3 +94,4 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 # Sources et pour aller plus loin :
 - https://owasp.org
 - https://pwning.owasp-juice.shop
+- [CNIL : Mots de passe : recommandations pour maîtriser sa sécurité](https://www.cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite)
