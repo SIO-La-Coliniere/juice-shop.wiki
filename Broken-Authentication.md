@@ -68,7 +68,7 @@ Mot de passe “par défaut” est généré lors d’un login OAuth Google (ana
 <img width="701" height="331" alt="image" src="https://github.com/user-attachments/assets/de9ab23e-c2c8-4c17-81cf-184ae142c762" />
 
 
-## Liste de vérification
+## ✅ Liste de vérification à réaliser 
 🔲 Détecter si une injection est possible 
 
 🔲 Analyser les messages d’erreur afin d'identifier un aspect révélateur
