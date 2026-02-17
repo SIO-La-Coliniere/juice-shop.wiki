@@ -81,10 +81,10 @@ Mot de passe “par défaut” est généré lors d’un login OAuth Google (ana
 ## 📣 Présentation des défis
 L'application Juice Shop propose plusieurs défis liés à Broken Authentication.
 
-1. Password Strength ⭐⭐ : "tout est une question de HASH"
+1. [Password Strength](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_the_administrators_user_credentials_without_previously_changing_them_or_applying_sql_injection) ⭐⭐ : "tout est une question de HASH"
 > Se connecter avec les identifiants de l'administrateur _sans les avoir préalablement modifiés ni avoir recours à l'injection SQL_.
   
-2. Reset Jim’s Password ⭐⭐⭐ : "Commentaires et question de sécurité : si tu n'as pas la REF..."
+2. [Reset Jim’s Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_jims_password_via_the_forgot_password_mechanism) ⭐⭐⭐ : "Commentaires et question de sécurité : si tu n'as pas la REF..."
 > Réinitialiser le mot de passe de Jim _via la fonction « Mot de passe oublié » en répondant honnêtement à sa question de sécurité_.
 
 _Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_the_password_of_bjoerns_owasp_account_via_the_forgot_password_mechanism) et [Reset Bender's Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_benders_password_via_the_forgot_password_mechanism)_
