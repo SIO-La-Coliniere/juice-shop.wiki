@@ -1,49 +1,64 @@
 # 🧩 Contextualiser
 
-## 🔍 Présenter la vulnérabilité étudiée (description et principe)
+## 🔍 Présentation de la vulnérabilité étudiée (description et principe)
 
-La **SQL Injection (SQLi)** est une vulnérabilité permettant à un attaquant d’injecter des commandes SQL dans une requête normalement prévue pour manipuler la base de données.  
-Elle apparaît lorsque des données utilisateur sont **intégrées dans une requête SQL sans sanitisation ni requêtes préparées**.  
+La **SQL Injection (SQLi)** est une vulnérabilité permettant à un attaquant d’injecter des commandes SQL dans les données d'entrée afin d'influencer l'exécution d'une requête normalement prévue pour manipuler la base de données.  
 
-
-## 📘 Énumérer les cas où la vulnérabilité apparaît  
+## 📘 Les cas où la vulnérabilité apparaît  
 
 Une faille SQLi survient lorsque l’application :
 - concatène des entrées utilisateur dans une requête SQL ;
 - ne valide pas les données (type, format, contenu) ;
-- ne paramètre pas ses requêtes ;
-- renvoie des messages d’erreur SQL détaillés (ex. `SQLITE_ERROR`).  
+- n'utilise pas des requêtes paramétrées;
+- renvoie des messages d’erreur SQL détaillés trop explicites (ex. `SQLITE_ERROR`).  
   
-## 🎯 Indiquer ce que permet la vulnérabilité (impacts possibles en contexte réel)
+## 🎯 Ce que permet la vulnérabilité (impacts possibles en contexte réel)
 
+- Usurpation d'identité 
 - Contournement de l’authentification 
-- Extraction massive de données sensibles (emails, mots de passe hashés, adresses, etc.)  
+- Extraction de données sensibles (emails, mots de passe hashés, adresses, etc.)  
+- Modification des données (insertion, mise à jour et suppression), risque d'indisponibilité du système
 - Lecture du schéma SQL de la base  
 - Exécution indirecte de logique non prévue par les développeurs  
-- Escalade de privilèges  
+- Élévation de privilèges  
 - Dans un SGBD différent : possibilité d’aller jusqu’à la prise de contrôle du serveur
 
 # 🧭 Cartographier
 
-## Donner des pistes sur ce qu’il faut chercher à analyser dans l’application
+## Ce qu’il faut chercher à analyser dans l’application
 
-- Les paramètres GET / POST modifiables librement :  
+- Points d'entrée de l'interface : formulaire de connexion, paramètres des URL, 
+- Points de terminaison d'API (paramètres des méthodes GET/POST/...): interaction directe avec l'API (via l'utilisation d'un client REST comme Insomnia, ou en ligne de commande avec curl),
 - La présence d’erreurs SQL révélées dans la réponse du serveur  
+- L'exécution simultanée par le serveur de base de données de plusieurs instructions SQL (séparées par des ";")
 - Le comportement anormal d’un champ : modification du nombre de résultats, comportements inattendus.  
-- Le nombre de colonnes attendues 
+- La structure des résultats renvoyés par les requêtes comme le nombre de colonnes par exemple
 
 # 🧪 Tester / Observer / Analyser
 
 ## Proposer des payloads à utiliser
 
-### 🧱 Structure générale du payload SQLi
-`<entrée initiale>')) UNION SELECT  --`
+Les attaquants peuvent exploiter les injections SQL dans une application comportant des requêtes de base de données dynamiques utilisant la concaténation de chaînes de caractères et des données saisies par l'utilisateur.
+Certains payloads vont volontairement provoquer des erreurs afin d'analyser les messages SQL générés.
 
-### 🧪 Payloads neutres (non dangereux)
+### 📦 Structure générale du payload SQLi
+
+Un paramètre d'entrée, non validé, est simplement ajouté à la requête ; un attaquant peut y insérer du code SQL que l'application exécutera sur la base de données.
+
+Les données proposées pour les charges utiles sont utilisées pour construire dynamiquement une requête SQL qui comporte une clause WHERE contournable (forcée l'évaluation systématique à Vrai).
+L'usage de la paire de tirets "--" indique que ce qui suit est à traiter en tant que commentaire
+
+`<entrée initiale>' <commande SQL> --` : le caractère ' permet la fermeture de l'entrée utilisateur attendu concaténée à au code. 
+<img width="781" height="440" alt="image" src="https://github.com/user-attachments/assets/3e7940a9-d7d4-4d80-b868-8251ac43589e" />
+source : [portswigger](https://portswigger.net/web-security/sql-injection)
+
+### 🧪 Exemples de payload(s) neutres (non dangereux) pour vérifier un comportement
+`'` : permet de tester le caractère spécial pour sonder la validation (login email du formulaire de connexion)
 
 `'"))'))` : permettent de détecter la présence d’une SQLi
 
-### 🚫 Payloads dangereux (exploitants)
+
+### 🚫 Exemples de payload(s) dangereux
 `' OR 1=1--`
 
 '`)) UNION SELECT '1'-- ')) UNION SELECT '1','2'--')) UNION SELECT '1','2','3','4','5','6','7','8','9'--`
@@ -52,6 +67,7 @@ Une faille SQLi survient lorsque l’application :
 `qwert')) UNION SELECT sql,'2','3','4','5','6','7','8','9' FROM sqlite_master--`
 
 `')) UNION SELECT id,email,password,'4','5','6','7','8','9' FROM Users--`
+
 
 # 🏱 Attendus du pentest
 ## 📣 Présentation du.des défi.s
@@ -92,7 +108,11 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
+
 > Pour les vulnérabilités de type Injection, s'assurer d'avoir répondu au minimum aux questions suivantes :
 > - 
 
 # Sources et pour aller plus loin :
+- [SQL  Injection](https://portswigger.net/web-security/sql-injection)
+- [SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
+- [Query Parameterization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html)
