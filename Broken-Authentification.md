@@ -55,7 +55,7 @@ admin@juice-sh.op'--
 ## 📣 Présentation des défis
 L'application Juice Shop propose plusieurs défis liés à Broken Authentication.
 
-- Password Strength ⭐⭐ : "tout est une question de Hash"
+- Password Strength ⭐⭐ : "tout est une question de HASH"
 > Se connecter avec les identifiants de l'administrateur _sans les avoir préalablement modifiés ni avoir recours à l'injection SQL_.
   
 - Reset Jim’s Password ⭐⭐⭐ : "Commentaires et question de sécurité : si tu n'as pas la REF..."
@@ -64,10 +64,10 @@ L'application Juice Shop propose plusieurs défis liés à Broken Authentication
 (_Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_the_password_of_bjoerns_owasp_account_via_the_forgot_password_mechanism) et [Reset Bender's Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_benders_password_via_the_forgot_password_mechanism)_
 
 
-- GDPR Data Erasure ⭐⭐⭐
-> Se connecter avec le compte utilisateur effacé de Chris.
+- [GDPR Data Erasure](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_chris_erased_user_account) ⭐⭐⭐ : "Tout est une question de date : la suppression laisse une trace temporelle" 
+> Se connecter avec le compte utilisateur effacé de Chris en utilisant une injection SQL pour récupérer son email.
 
-- Change Bender’s Password ⭐⭐⭐⭐
+- [Change Bender’s Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_change_benders_password_into_slurmcl4ssic_without_using_sql_injection_or_forgot_password) ⭐⭐⭐⭐ : "Tout est dans le test du backend Change-Password"
 > Changer le mot de passe de Bender en slurmCl4ssic _sans utiliser d'injection SQL ni la fonction « Mot de passe oublié »_.
 
 - [Login Bjoern](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_bjoerns_gmail_account) ⭐⭐⭐⭐ : "Tout repose dans la compréhension de 'btoa'"
