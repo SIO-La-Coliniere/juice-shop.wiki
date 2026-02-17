@@ -55,28 +55,27 @@ admin@juice-sh.op'--
 ## 📣 Présentation des défis
 L'application Juice Shop propose plusieurs défis liés à Broken Authentication.
 
-- Password Strength ⭐⭐ : "tout est une question de HASH"
+1. Password Strength ⭐⭐ : "tout est une question de HASH"
 > Se connecter avec les identifiants de l'administrateur _sans les avoir préalablement modifiés ni avoir recours à l'injection SQL_.
   
-- Reset Jim’s Password ⭐⭐⭐ : "Commentaires et question de sécurité : si tu n'as pas la REF..."
+2. Reset Jim’s Password ⭐⭐⭐ : "Commentaires et question de sécurité : si tu n'as pas la REF..."
 > Réinitialiser le mot de passe de Jim _via la fonction « Mot de passe oublié » en répondant honnêtement à sa question de sécurité_.
 
 (_Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_the_password_of_bjoerns_owasp_account_via_the_forgot_password_mechanism) et [Reset Bender's Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_reset_benders_password_via_the_forgot_password_mechanism)_
 
-
-- [GDPR Data Erasure](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_chris_erased_user_account) ⭐⭐⭐ : "Tout est une question de date : la suppression laisse une trace temporelle" 
+3. [GDPR Data Erasure](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_chris_erased_user_account) ⭐⭐⭐ : "Tout est une question de date : la suppression laisse une trace temporelle" 
 > Se connecter avec le compte utilisateur effacé de Chris en utilisant une injection SQL pour récupérer son email.
 
-- [Change Bender’s Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_change_benders_password_into_slurmcl4ssic_without_using_sql_injection_or_forgot_password) ⭐⭐⭐⭐ : "Tout est dans le test du backend Change-Password"
+4. [Change Bender’s Password](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_change_benders_password_into_slurmcl4ssic_without_using_sql_injection_or_forgot_password) ⭐⭐⭐⭐ : "Tout est dans le test du backend Change-Password"
 > Changer le mot de passe de Bender en slurmCl4ssic _sans utiliser d'injection SQL ni la fonction « Mot de passe oublié »_.
 
-- [Login Bjoern](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_bjoerns_gmail_account) ⭐⭐⭐⭐ : "Tout repose dans la compréhension de 'btoa'"
+5. [Login Bjoern](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_bjoerns_gmail_account) ⭐⭐⭐⭐ : "Tout repose dans la compréhension de 'btoa'"
 > Se connecter au compte Gmail de Bjoern _sans avoir préalablement modifié son mot de passe, utilisé d'injection SQL ou piraté son compte Google_.
 
-- Reset Morty’s password 
+6. Reset Morty’s password 
 > Rediger/compléter/analyser le [script](https://gist.github.com/philly-vanilly/70cd34a7686e4bb75b08d3caa1f6a820) permettant de ... via the Forgot Password mechanism
 
-- Two Factor Authentication ⭐⭐⭐⭐⭐
+7. Two Factor Authentication ⭐⭐⭐⭐⭐
 > Résoudre le problème d'authentification à deux facteurs pour l'utilisateur « wurstbrot ». _(Désactiver, contourner ou modifier ses paramètres d'authentification à deux facteurs ne constitue pas une solution.)_
 
 ## 🏆 Résolution du.des défi.s
