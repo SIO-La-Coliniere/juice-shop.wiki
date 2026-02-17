@@ -77,7 +77,7 @@ source : [portswigger](https://portswigger.net/web-security/sql-injection)
 
 > Pour déterminer le nombre de colonnes requises
 
-`' UNION SELECT '1'--` 
+`' UNION SELECT '1'--` : on note au passage qu'un SELECT peut aussi recevoir des valeurs "statiques" comme '1'. On pourrait même noter  1 as 'id'.
 
 `' UNION SELECT '1','2'-- `
 
@@ -109,19 +109,19 @@ Même chemin d'attaque pour [Login Jim](https://pwning.owasp-juice.shop/companio
 3. [User Credentials](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_retrieve_a_list_of_all_user_credentials_via_sql_injection) :star::star::star::star: : "L'union fait la force"
 > Afficher la liste des comptes utilisateurs à l'aide d'une injection SQL
 
-4. [Compte éphémère](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_log_in_with_the_non_existing_accountant_without_ever_registering_that_user) :star::star::star::star:
+4. [Compte éphémère](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_log_in_with_the_non_existing_accountant_without_ever_registering_that_user) :star::star::star::star: : "Un Select peut aussi recevoir directement les valeurs"
 > Se connecter avec un compte inexistant sans enregistrer cet utilisateur
 
-5. Manipulation NoSQL :star::star::star::star:
+5. [Manipulation NoSQL]() :star::star::star::star:
 > Mettre à jour plusieurs avis en même temps
 
-6. NoSQL DoS :star::star::star::star:
+6. [NoSQL DoS]() :star::star::star::star:
 > Laisser le serveur dormir un peu ...
 
-7. NoSQL Exflitration :star::star::star::star::star:
+7. [NoSQL Exflitration]() :star::star::star::star::star:
 > « Toutes vos commandes nous appartiennent! Même celles qui ne le sont pas. »
 
-8. Injection SSTI :star::star::star::star::star::star:
+8. [Injection SSTI]() :star::star::star::star::star::star:
 
 
 ## 🏆 Résolution du.des défi.s
