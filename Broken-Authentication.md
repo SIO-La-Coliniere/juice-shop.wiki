@@ -28,14 +28,17 @@ Une application vulnérable permet des attaques telles que le bourrage d'identif
 
 # 🧭 Cartographier
 ## Ce qu’il faut chercher à analyser dans l’application :
-- Points d'entrée de l'interface : formulaire de connexion, paramètres des URL
-- Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme `Insomnia`, ou en ligne de commande avec `curl`)
-- La structure de la table contenant les utilisateurs
+- Points d'entrée de l'interface : formulaire de connexion, paramètres des URL,
+- Points de terminaison d'API : interaction directe avec l'API (via l'utilisation d'un client REST comme `Insomnia`, ou en ligne de commande avec `curl`),
+- Schéma de la base de données notamment celui de la table contenant les utilisateurs,
 - Mécanismes de récupération de mot de passe,
 - Messages d’erreurs.
 
 # 🧪 Tester / Observer / Analyser
-## Payloads
+## Exemples de charges utiles (payloads) à utiliser
+
+💡Rappel : les payloads présentés ci-dessous (et fournis en exemple dans les défis) peuvent être injectés comme valeur dans une URL, un champ de saisie soit via l'interface web, soit via l'appel à des points de terminaison d'API (le mécanisme de sécurisation côté client étant alors outrepassé).
+
 ### 📦 Structure générale d'un payload
 `' OR 1=1--`
 
