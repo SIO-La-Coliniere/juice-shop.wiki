@@ -2,6 +2,7 @@
 
 ## 🔍 Présenter la vulnérabilité étudiée (description et principe)
 La vulnérabilité **Broken Authentication** regroupe l’ensemble des faiblesses permettant à un attaquant de compromettre le **mécanisme d’[authentification](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)** d’une application web.
+
 Au delà de la simple connexion à une application, les fonctionnalités liées à l'authentification couvre aussi le stockage des credentials, la récupération ou le changement de mot de passe.
 
 ## 📘 Enumérer les cas où la vulnérabilité apparaît
