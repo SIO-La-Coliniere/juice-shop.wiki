@@ -98,7 +98,7 @@ ou avec `ORDER BY`:
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis Injections (ordre croissant de difficultés), parmi lesquels : 
 
-1. (Login Admin)[https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_the_administrators_user_account] :star::star:
+1. [Login Admin](https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_the_administrators_user_account) :star::star:
 > Se connecter avec le compte utilisateur de l'administrateur en réalisant une injection SQL _(autre méthode proposée pour le défi n°1 de Broken Atuhentication)_
 
 Même chemin d'attaque pour [Login Jim](https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_jims_user_account) :star::star::star: et [Login Bender](https://pwning.owasp-juice.shop/companion-guide/latest/part2/injection.html#_log_in_with_benders_user_account) :star::star::star:
