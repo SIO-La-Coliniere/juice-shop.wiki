@@ -37,7 +37,12 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
 
 # Trucs et Astuces
 
-* Exploiter les **DevTools** à fond : fonctionnalité de recherche pour explorer le code, onglet Réseau pour observer le trafic, décortiquer les Responses du serveur telles que les erreurs,... 
+* Exploiter les **DevTools** à fond : 
+  - explorer le code avec la fonctionnalité de recherche, 
+  - observer le trafic avec l'onglet Réseau 
+  - analyser/modifier les réponses du serveur telles que les erreurs, 
+  - modifier les variables de session (Session Storage) 
+ 
 * Les **charges utiles** (payloads) fournies en exemple dans les défis peuvent être injectés : 
      - comme valeur dans une URL, un champ de saisie,... 
      - via l'**interface web**
