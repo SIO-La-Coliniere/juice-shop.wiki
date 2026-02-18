@@ -58,8 +58,42 @@ Modification d'un UserId pour accéder aux données d'un autre utilisateur
 - [ ] Rôle vérifié côté client uniquement ?
 
 # 🏱 Attendus du pentest
-## 📣 Défis
-Analyse des défis Juice Shop liés au Broken Access Control : HPP, IDOR, accès admin…
+## 📣 Présentation du.des défi.s
+Il existe plusieurs défis Broken Access Control (ordre croissant de difficultés), parmi lesquels : 
+
+[Admin Section](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-access-control.html#_access_the_administration_section_of_the_store) ⭐⭐
+> Accéder à la section administration
+
+[Five-Star Feedback](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/broken-access-control.html#_get_rid_of_all_5_star_customer_feedback) ⭐⭐ : "Facile par l'interface"
+> Supprimer tous les commentaires clients 5 étoiles.
+
+[View another user’s shopping basket](https://pwning.owasp-juice.shop/companion-guide/snapshot/appendix/solutions.html#_view_another_users_shopping_basket) ⭐⭐ : "Le temps d'une session"
+> Afficher le panier d'un autre utilisateur.
+
+[Forged Feedback](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/broken-access-control.html#_post_some_feedback_in_another_users_name) ⭐⭐⭐ : "Tout repose sur l'identification de l'auteur"
+> Poster un commentaire sous le nom d'un autre utilisateur.
+
+[Manipulate Basket](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/broken-access-control.html#_put_an_additional_product_into_another_users_shopping_basket) ⭐⭐⭐ : "Tout est dans l'art de polluer les paramètres HTTP"
+>  Ajouter un produit supplémentaire au panier d'un autre utilisateur.
+
+[Product Tampering]() ⭐⭐⭐
+> Modifiez hrefle lien dans la description du produit OWASP SSL Advanced Forensic Tool (O-Saft) en https://owasp.slack.com/ .
+
+[CSRF]()⭐⭐⭐
+> Modifier le nom d'un utilisateur en effectuant une falsification de requête intersite (CSRF) depuis une autre origine.
+
+[Forged Review]()⭐⭐⭐
+> Publier un avis sur un produit en tant qu'autre utilisateur ou modifier l'avis existant d'un utilisateur.
+
+[Easter Egg]() ⭐⭐⭐⭐
+> Trouvez l'œuf de Pâques caché.
+
+[SSRF]() ⭐⭐⭐⭐⭐⭐
+> Demander une ressource cachée sur le serveur via le serveur.
+
+
+
+
 
 ## 🏆 Résolution
 - Démarche d’exploitation,
@@ -78,3 +112,11 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 📝 Un retour d’expérience : ce qui est à retenir
 
 # Sources et pour aller plus loin :
+
+## Sources
+- [HTTP Parameter Pollution](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution)
+
+## Défis supplémentaires
+
+[Find an accidentally deployed code sandbox](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/broken-access-control.html#_find_an_accidentally_deployed_code_sandbox) ⭐⭐
+> Trouver un environnement de test de code déployé par erreur pour écrire des contrats intelligents à la volée.
