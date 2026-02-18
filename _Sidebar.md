@@ -3,5 +3,6 @@
 * [Snyk : une plateforme de sécurité du développement](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Snyk-:-une-plateforme-de-s%C3%A9curit%C3%A9-du-d%C3%A9veloppement)
 * [Broken Authentication](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Broken-Authentication)
 * [Injection SQL](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Injection)
+* [Broken Access Control](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Broken-Access-Control)
 * [XXE ‐ XML External Entity Injection](https://github.com/SIO-La-Coliniere/juice-shop/wiki/XXE-%E2%80%90-XML-External-Entity-Injection)
 * [XSS : Cross‐Site scripting](https://github.com/SIO-La-Coliniere/juice-shop/wiki/XSS-:-Cross%E2%80%90Site-scripting)
