@@ -82,14 +82,15 @@ Il existe plusieurs défis Broken Access Control (ordre croissant de difficulté
 [CSRF]()⭐⭐⭐
 > Modifier le nom d'un utilisateur en effectuant une falsification de requête intersite (CSRF) depuis une autre origine.
 
-[Forged Review]()⭐⭐⭐
+[Forged Review](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-access-control.html#_post_a_product_review_as_another_user_or_edit_any_users_existing_review)⭐⭐⭐ : "Burp est votre allié"
 > Publier un avis sur un produit en tant qu'autre utilisateur ou modifier l'avis existant d'un utilisateur.
 
 [Easter Egg]() ⭐⭐⭐⭐
 > Trouvez l'œuf de Pâques caché.
 
-[SSRF]() ⭐⭐⭐⭐⭐⭐
+[SSRF](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-access-control.html#_request_a_hidden_resource_on_server_through_server) ⭐⭐⭐⭐⭐⭐
 > Demander une ressource cachée sur le serveur via le serveur.
+Pré-requis : il faut avoir résolu ce challenge Infect the server with juicy malware by abusing arbitrary command execution
 
 
 
