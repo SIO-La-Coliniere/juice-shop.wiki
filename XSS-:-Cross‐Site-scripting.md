@@ -4,6 +4,9 @@
 
 Cross‑Site Scripting (XSS) est une famille de vulnérabilités où une application web renvoie du contenu non fiable dans une page, permettant l’exécution de code (souvent JavaScript) dans le navigateur de la victime avec le contexte de confiance du site. 
 
+<img width="781" height="440" alt="image" src="https://github.com/user-attachments/assets/8bd619bd-6935-4cf5-a4e4-ce285b9cae47" />
+_(source : portswigger)_
+
 On distingue trois formes principales :
 
 - **attaque XSS réfléchie** : le script injecté, provient de la requête en cours et est renvoyé immédiatement par le serveur web par exemple dans un message d'erreur, un résultat de recherche ou tout autre réponse.
@@ -131,4 +134,5 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 
 
 # Sources et pour aller plus loin :
+- [Cross-site scripting (PortSwigger)](https://portswigger.net/web-security/cross-site-scripting)
 - [Attaques DOM-based XSS](https://www.vaadata.com/blog/fr/attaques-dom-based-xss-principes-impacts-exploitations-et-bonnes-pratiques-securite/)
