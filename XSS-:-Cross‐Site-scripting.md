@@ -5,6 +5,7 @@
 Cross‑Site Scripting (XSS) est une famille de vulnérabilités où une application web renvoie du contenu non fiable dans une page, permettant l’exécution de code (souvent JavaScript) dans le navigateur de la victime avec le contexte de confiance du site. 
 
 <img width="781" height="440" alt="image" src="https://github.com/user-attachments/assets/8bd619bd-6935-4cf5-a4e4-ce285b9cae47" />
+
 _(source : portswigger)_
 
 On distingue trois formes principales :
