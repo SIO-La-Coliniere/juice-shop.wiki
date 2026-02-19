@@ -44,6 +44,8 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
   - analyser/modifier les réponses du serveur telles que les erreurs, 
   - modifier les variables de session (Session Storage) 
  
+* Utiliser l'[outil professionnel Burp Suite](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Pentest-:-l'outil-Burp-Suite) pour tester la sécurité des applications web.
+
 * Les **charges utiles** (payloads) fournies en exemple dans les défis peuvent être injectés : 
      - comme valeur dans une URL, un champ de saisie,... 
      - via l'**interface web**
