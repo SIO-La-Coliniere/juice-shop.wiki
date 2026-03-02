@@ -51,12 +51,6 @@ HTTP Parameter Pollution :
 Modification d'un UserId pour accéder aux données d'un autre utilisateur
 ```
 
-## Liste de vérification
-- [ ] ID prédictibles ?
-- [ ] Endpoints accessibles sans permissions ?
-- [ ] Données d’un autre utilisateur visibles ?
-- [ ] Rôle vérifié côté client uniquement ?
-
 # 🏱 Attendus du pentest
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis Broken Access Control (ordre croissant de difficultés), parmi lesquels : 
