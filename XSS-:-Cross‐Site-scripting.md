@@ -119,7 +119,7 @@ Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels
 4. [CSP Bypass](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xss.html#_bypass_the_content_security_policy_and_perform_an_xss_attack_on_a_legacy_page) :star::star::star::star:
 > Effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/#autorisation-du-javascript-inline-unsafe-inline) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
 
-5. Server-side XSS Protection :star::star::star::star: 
+5. [Server-side XSS Protection](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xss.html#_perform_a_persisted_xss_attack_bypassing_a_server_side_security_mechanism) :star::star::star::star: 
 > Effectuer une attaque XSS persistée en contournant le mécanisme de protection côté serveur
 
 > 🔍 Piste : la plateforme d'analyse de code Snyk a detecté une vulnérabilité XSS parmi les dépendances du projet (pakcage.json : sanitize-html@1.4.2). Cette vulnérabilité a notamment fait l'objet d'une [issue sur le dépôt github](https://github.com/apostrophecms/sanitize-html/issues/29).  
