@@ -133,8 +133,6 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
 
-> Pour les vulnérabilités de type Injection, s'assurer d'avoir répondu au minimum aux questions suivantes :
-> - 
 
 # Sources et pour aller plus loin :
 - [SQL  Injection](https://portswigger.net/web-security/sql-injection)
