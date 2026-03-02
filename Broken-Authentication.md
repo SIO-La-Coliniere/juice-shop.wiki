@@ -98,11 +98,9 @@ _Défis similaires : [Reset Bjoerns Password](https://pwning.owasp-juice.shop/co
 5. [Login Bjoern](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_log_in_with_bjoerns_gmail_account) ⭐⭐⭐⭐ : "Tout repose dans la compréhension de 'btoa'"
 > Se connecter au compte Gmail de Bjoern _sans avoir préalablement modifié son mot de passe, utilisé d'injection SQL ou piraté son compte Google_.
 
-6. Reset Morty’s password 
-> Rediger/compléter/analyser le [script](https://gist.github.com/philly-vanilly/70cd34a7686e4bb75b08d3caa1f6a820) permettant de ... via the Forgot Password mechanism
-
-7. [Two Factor Authentication](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_solve_the_2fa_challenge_for_user_wurstbrot) ⭐⭐⭐⭐⭐ : "Trop facile, une fois la clé OTP exposée !"
+6. [Two Factor Authentication](https://pwning.owasp-juice.shop/companion-guide/latest/part2/broken-authentication.html#_solve_the_2fa_challenge_for_user_wurstbrot) ⭐⭐⭐⭐⭐ : "Trop facile, une fois la clé OTP exposée !"
 > Résoudre le problème d'authentification à deux facteurs pour l'utilisateur « wurstbrot ». _(Désactiver, contourner ou modifier ses paramètres d'authentification à deux facteurs ne constitue pas une solution.)_
+
 
 ## 🏆 Résolution du.des défi.s
 
@@ -110,6 +108,13 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
+
+
+## Défis supplémentaires
+
+- Reset Morty’s password 
+> Aider vous du [script](https://gist.github.com/philly-vanilly/70cd34a7686e4bb75b08d3caa1f6a820) via the Forgot Password mechanism
+
 
 # 📚 Sources et pour aller plus loin :
 - https://owasp.org
