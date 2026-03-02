@@ -168,4 +168,7 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 📝 Un retour d’expérience : ce qui est à retenir
 
 
-# :books: Sources et pour aller plus loin :
+# :books: Sources et pour aller plus loin
+
+## Sources
+- [XXE - portswigger](https://portswigger.net/web-security/xxe)
