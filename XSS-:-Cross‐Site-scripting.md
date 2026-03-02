@@ -107,16 +107,16 @@ OWASP Juice Shop est une application volontairement vulnérable, riche en scéna
 ## 📣 Présentation du.des défi.s
 Il existe plusieurs défis XSS (ordre croissant de difficultés), parmi lesquels : 
 
-1. DOM XSS :star:
+1. [DOM XSS](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xss.html#_perform_a_dom_xss_attack) :star:
 > Réaliser une attaque DOM XSS
 
-2. Reflected XSS :star::star: 
+2. [Reflected XSS](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xss.html#_perform_a_reflected_xss_attack) :star::star: 
 > Réaliser une attaque XSS réflechie en utilisant pour l'injection un vecteur URL
 
-3. API-only XSS :star::star::star:
+3. [API-only XSS](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xss.html#_perform_a_persisted_xss_attack_without_using_the_frontend_application_at_all) :star::star::star:
 > Effectuer une attaque XSS persistée _sans utiliser l'application frontend_ 
 
-4. CSP Bypass :star::star::star::star:
+4. [CSP Bypass](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xss.html#_bypass_the_content_security_policy_and_perform_an_xss_attack_on_a_legacy_page) :star::star::star::star:
 > Effectuer une attaque XSS en outrepassant la [Content Security Policy](https://www.vaadata.com/blog/fr/content-security-policy-csp-techniques-de-contournement-et-bonnes-pratiques-securite/#autorisation-du-javascript-inline-unsafe-inline) depuis une [page legacy](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Home) (CSP visible dans l'entête de la réponse du serveur → DevTools>Network>Headers).
 
 5. Server-side XSS Protection :star::star::star::star: 
