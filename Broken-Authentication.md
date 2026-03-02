@@ -110,8 +110,6 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
-> Pour les vulnérabilités de type Broken Authentification, s'assurer d'avoir répondu au minimum aux questions suivantes :
-> - Quels sont les 5 critères d'une bonne question de sécurité ?
 
 # Sources et pour aller plus loin :
 - https://owasp.org
