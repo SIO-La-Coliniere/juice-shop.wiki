@@ -138,13 +138,19 @@ Exemple générique :
 <foo>&xxe;</foo>
 ```
 
-# ✅ Liste de vérification (optionnel)
+## ✅ Liste de vérification à réaliser 
 🔲 Désactiver la résolution d’entités externes
+
 🔲 Désactiver les déclarations DOCTYPE
+
 🔲 Utiliser un parseur XML sécurisé
+
 🔲 Valider strictement le schéma XML attendu
+
 🔲 Filtrer les fichiers uploadés (MIME, extension, contenu)
+
 🔲 Préférer des formats plus sûrs (JSON)
+
 🔲 Isoler les traitements XML complexes dans une sandbox
 
 # 🏱 Attendus du pentest
