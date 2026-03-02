@@ -111,7 +111,7 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
 * 📝 Un retour d’expérience : ce qui est à retenir
 
-# Sources et pour aller plus loin :
+# 📚 Sources et pour aller plus loin :
 - https://owasp.org
 - https://pwning.owasp-juice.shop
 - [CNIL : Mots de passe : recommandations pour maîtriser sa sécurité](https://www.cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite)
