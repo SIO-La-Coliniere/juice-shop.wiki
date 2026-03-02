@@ -134,7 +134,7 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 📝 Un retour d’expérience : ce qui est à retenir
 
 
-# Sources et pour aller plus loin :
+# 📚 Sources et pour aller plus loin :
 - [SQL  Injection](https://portswigger.net/web-security/sql-injection)
 - [SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
 - [Query Parameterization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html)
