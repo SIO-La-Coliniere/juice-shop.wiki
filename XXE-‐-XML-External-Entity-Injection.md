@@ -171,4 +171,4 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 # :books: Sources et pour aller plus loin
 
 ## Sources
-- [XXE - portswigger](https://portswigger.net/web-security/xxe)
+- [XXE - portswigger : presentation and labs](https://portswigger.net/web-security/xxe)
