@@ -139,24 +139,23 @@ Exemple générique :
 ```
 
 # ✅ Liste de vérification (optionnel)
-[ ] Désactiver la résolution d’entités externes
-[ ] Désactiver les déclarations DOCTYPE
-[ ] Utiliser un parseur XML sécurisé
-[ ] Valider strictement le schéma XML attendu
-[ ] Filtrer les fichiers uploadés (MIME, extension, contenu)
-[ ] Préférer des formats plus sûrs (JSON)
-[ ] Isoler les traitements XML complexes dans une sandbox
+🔲 Désactiver la résolution d’entités externes
+🔲 Désactiver les déclarations DOCTYPE
+🔲 Utiliser un parseur XML sécurisé
+🔲 Valider strictement le schéma XML attendu
+🔲 Filtrer les fichiers uploadés (MIME, extension, contenu)
+🔲 Préférer des formats plus sûrs (JSON)
+🔲 Isoler les traitements XML complexes dans une sandbox
 
 # 🏱 Attendus du pentest
 
-## 📣 Présentation du défi
-[Récupération de données sensibles](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xxe.html#_retrieve_the_content_of_cwindowssystem_ini_or_etcpasswd_from_the_server) : Retrieve the content of C:\Windows\system.ini or /etc/passwd from the server
+## 📣 Présentation des défis 
+[Récupération de données sensibles](https://pwning.owasp-juice.shop/companion-guide/latest/part2/xxe.html#_retrieve_the_content_of_cwindowssystem_ini_or_etcpasswd_from_the_server) ⭐⭐⭐ 
+> Récupérer le contenu du fichier /etc/passwd depuis le serveur.
 
-Dans OWASP Juice Shop, la vulnérabilité apparaît dans la fonctionnalité d’**import de panier**, qui accepte un fichier XML mal validé.
-Dans Juice Shop, l’impact principal est la **lecture de fichiers locaux**.
-Dans Juice Shop, la cible est l’endpoint d’**import de panier**.
 
-## 🏆 Résolution du défi
+
+## 🏆 Résolution du.des défi.s
 Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
 * 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
 * 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
