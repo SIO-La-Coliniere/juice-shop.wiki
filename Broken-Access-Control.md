@@ -104,7 +104,7 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 Pré-requis : il faut avoir résolu ce challenge Infect the server with juicy malware by abusing arbitrary command execution
 
 
-# 📚 Sources et pour aller plus loin :
+# 📚 Sources et pour aller plus loin
 
 ## Sources
 - [HTTP Parameter Pollution](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution)
