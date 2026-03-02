@@ -123,7 +123,7 @@ Même chemin d'attaque pour [Login Jim](https://pwning.owasp-juice.shop/companio
 
 8. [Injection SSTI](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_infect_the_server_with_juicy_malware_by_abusing_arbitrary_command_execution) :star::star::star::star::star::star:
 > Infecter le serveur avec un logiciel malveillant en exploitant l'exécution de commandes arbitraires.
-> L'équipe de développeurs met à disposition un malware nommé `[juicy malware](https://github.com/J12934/juicy-malware)`. ⚠️ Prenez le temps de lire de README avant de télécharger ce logiciel.
+> L'équipe de développeurs met à disposition un malware nommé [juicy malware](https://github.com/J12934/juicy-malware). ⚠️ Prenez le temps de lire de README avant de télécharger ce logiciel.
 
 
 
