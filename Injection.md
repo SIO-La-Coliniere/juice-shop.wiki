@@ -112,6 +112,15 @@ Même chemin d'attaque pour [Login Jim](https://pwning.owasp-juice.shop/companio
 4. [Compte éphémère](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/injection.html#_log_in_with_the_non_existing_accountant_without_ever_registering_that_user) :star::star::star::star: : "Un Select peut aussi recevoir directement les valeurs"
 > Se connecter avec un compte inexistant sans enregistrer cet utilisateur
 
+
+
+## 🏆 Résolution du.des défi.s
+Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
+* 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
+* 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
+* 📝 Un retour d’expérience : ce qui est à retenir
+
+## Défis supplémentaires
 5. [Manipulation NoSQL]() :star::star::star::star:
 > Mettre à jour plusieurs avis en même temps
 
@@ -125,16 +134,10 @@ Même chemin d'attaque pour [Login Jim](https://pwning.owasp-juice.shop/companio
 > Infecter le serveur avec un logiciel malveillant en exploitant l'exécution de commandes arbitraires.
 > L'équipe de développeurs met à disposition un malware nommé [juicy malware](https://github.com/J12934/juicy-malware). ⚠️ Prenez le temps de lire de README avant de télécharger ce logiciel.
 
-
-
-## 🏆 Résolution du.des défi.s
-Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
-* 🔍 La démarche d’exploitation : pour chacun des défis relevés, indiquer les payloads utilisés et les résultats obtenus (avec preuves/captures)
-* 🛡️ Les mesures de correction envisageables au niveau de code (ces dernières ne sont pas nécessairement implémentées)
-* 📝 Un retour d’expérience : ce qui est à retenir
-
-
 # 📚 Sources et pour aller plus loin :
 - [SQL  Injection](https://portswigger.net/web-security/sql-injection)
 - [SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
 - [Query Parameterization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html)
+
+
+
