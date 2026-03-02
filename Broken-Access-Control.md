@@ -86,7 +86,18 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 📝 Un retour d’expérience : ce qui est à retenir
 
 
+
+
+# 📚 Sources et pour aller plus loin
+
+## Sources
+- [HTTP Parameter Pollution](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution)
+
 ## Défis supplémentaires
+
+- [Find an accidentally deployed code sandbox](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/broken-access-control.html#_find_an_accidentally_deployed_code_sandbox) ⭐⭐
+> Trouver un environnement de test de code déployé par erreur pour écrire des contrats intelligents à la volée.
+
 - [CSRF]()⭐⭐⭐
 > Modifier le nom d'un utilisateur en effectuant une falsification de requête intersite (CSRF) depuis une autre origine.
 
@@ -97,13 +108,3 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 > Demander une ressource cachée sur le serveur via le serveur.
 Pré-requis : il faut avoir résolu ce challenge Infect the server with juicy malware by abusing arbitrary command execution
 
-
-# 📚 Sources et pour aller plus loin
-
-## Sources
-- [HTTP Parameter Pollution](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution)
-
-## Défis supplémentaires
-
-[Find an accidentally deployed code sandbox](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/broken-access-control.html#_find_an_accidentally_deployed_code_sandbox) ⭐⭐
-> Trouver un environnement de test de code déployé par erreur pour écrire des contrats intelligents à la volée.
