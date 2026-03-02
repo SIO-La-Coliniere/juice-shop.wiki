@@ -1,1 +1,1 @@
-B3 - Cybersécurité des services informatiques
+Ressource proposée dans le cadre du Bloc 3 - Cybersécurité des services informatiques - BTS SIO
