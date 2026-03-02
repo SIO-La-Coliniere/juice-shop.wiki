@@ -110,13 +110,15 @@ Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rend
 * 📝 Un retour d’expérience : ce qui est à retenir
 
 
+# 📚 Sources et pour aller plus loin
+
+## Sources 
+- https://owasp.org
+- https://pwning.owasp-juice.shop
+- [CNIL : Mots de passe : recommandations pour maîtriser sa sécurité](https://www.cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite)
+
 ## Défis supplémentaires
 
 - Reset Morty’s password 
 > Aider vous du [script](https://gist.github.com/philly-vanilly/70cd34a7686e4bb75b08d3caa1f6a820) via the Forgot Password mechanism
 
-
-# 📚 Sources et pour aller plus loin :
-- https://owasp.org
-- https://pwning.owasp-juice.shop
-- [CNIL : Mots de passe : recommandations pour maîtriser sa sécurité](https://www.cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite)
