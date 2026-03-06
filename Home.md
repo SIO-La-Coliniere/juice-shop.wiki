@@ -9,6 +9,9 @@ Ce wiki propose d'étudier de [nombreuses vulnérabilités](https://pwning.owasp
 
 Afin de mener à bien ces missions, vous devez créer sur ce projet, une branche qui contiendra vos comptes rendus ainsi que vos évolutions de code.
 
+# Visite guidée de l'application
+
+Voici une documentation permettant de réaliser une [visite guidée de l'application](https://pwning.owasp-juice.shop/companion-guide/latest/part1/happy-path.html#_happy_path).
 # IMPORTANT : A lire avant de de débuter les challenges : page Legacy ou SPA ? 
 
 OWASP Juice Shop est une application web entièrement développée en **JavaScript** et **TypeScript**.
