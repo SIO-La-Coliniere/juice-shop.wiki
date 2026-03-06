@@ -54,3 +54,9 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
      - via l'**interface web**
      - ou via l'appel à des **points de terminaison d'API** (le mécanisme de sécurisation côté client étant alors outrepassé).
 * L'application dispose d'une page d'administration qui vous sera très utile pour résoudre les challenges : commencer par cette quête :)
+
+# Premier Challenge : l'accès au tableau des scores
+
+Une fois l'application installée [Owasp Juice Shop : installation](https://github.com/SIO-La-Coliniere/juice-shop/wiki/Owasp-Juice-Shop-:-installation)
+
+* Résoudre le premier challenge : [Find the Score Board](https://pwning.owasp-juice.shop/companion-guide/snapshot/part2/score-board.html)
