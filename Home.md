@@ -35,6 +35,9 @@ OWASP Juice Shop est une application web entièrement développée en **JavaScri
 | **Rendu du contenu**                | HTML statique, traitement manuel                 | Interpolation et sanitisation automatiques d’Angular    |
 | **Interaction API**                 | Rare, logique simple                             | XHR/REST systématiques pour toutes actions              |
 
+Remarque : vous vous apercevrez lorsque vous accéderez au code javascript qu'il a parfois été **[minifié](https://developer.mozilla.org/fr/docs/Glossary/Minification)**. Choisissez bien votre outil de lecture de code !
+
+
 3. Base de données : [SQLite](https://www.sqlite.org/)
   * Sequelize et finale-rest servent de couche d'abstraction
 
