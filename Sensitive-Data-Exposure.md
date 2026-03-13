@@ -48,6 +48,7 @@ Chemin relatif
 - [ ] Répertoires listables ?
 - [ ] Backups accessibles ?
 - [ ] Logs contenant des données sensibles ?
+- [ ] API interrogeable ? 
 - [ ] XXE possible ?
 
 # 🏱 Attendus du pentest
