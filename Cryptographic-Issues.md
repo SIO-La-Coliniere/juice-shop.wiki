@@ -44,6 +44,8 @@ Une défaillance cryptographique apparaît lorsqu’une application :
 
 # 🧪 Tester / Observer / Analyser
 
+Les défis de cette catégorie ne reposent pas sur des “payloads” classiques (comme XSS ou SQLi), mais sur la manipulation de mécanismes cryptographiques faibles, l’exposition de clés, ou la reconstruction de signatures. Il s'agit avant tout de comprendre comment l'application met en oeuvre les mécanismes de protection.
+
 ## Payloads à utiliser
 
 ### 🔧 Structure générale
@@ -59,7 +61,7 @@ Un "payload" ici n’est pas une attaque directe mais une **variation cryptograp
 
 ### 🚫 Payloads dangereux (uniquement en environnement Juice Shop)
 - modifier un coupon signé puis reconstruire une signature si la clé est exposée ;
-- rejouer une signature triviale issue d’un secret trouvé dans `/ftp` ;
+- rejouer une signature triviale issue d’un secret trouvé ;
 - simuler une falsification de token dont la structure est prévisible.
 
 ---
