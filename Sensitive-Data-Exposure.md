@@ -52,7 +52,7 @@ Une faille apparaît lorsque l’application :
 
 # 🏱 Attendus du pentest
 ## 📣 Défis
-Analyse des défis Juice Shop liés à l’exposition de données.
+[Présentation des défis d'Owasp Juice Shop liée à l'exposition de données sensibles](https://pwning.owasp-juice.shop/companion-guide/latest/part2/sensitive-data-exposure.html).
 
 ## 🏆 Résolution du.des défi.s
 Déposer sur le dépôt moodle prévu à cet effet <NOM_DU_DEPOT> un compte rendu de l'activité de pentest précisant :
